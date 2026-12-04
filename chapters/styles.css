@@ -103,6 +103,7 @@
 
 .chapter-social {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
     margin-top: auto;
     padding-top: 1rem;
