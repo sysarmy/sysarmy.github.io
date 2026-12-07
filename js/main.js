@@ -1,6 +1,6 @@
 
-// Force https
-if (location.protocol != 'https:') {
+// Force https (skip local development)
+if (location.protocol === 'http:' && !/^(localhost|127\.|0\.0\.0\.0|::1|\[::1\]|192\.168\.|10\.)/.test(location.hostname)) {
     location.href = 'https:' + window.location.href.substring(window.location.protocol.length);
 }
 
