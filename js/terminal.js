@@ -214,7 +214,8 @@
                 'blog.service': { desc: 'novedades y artículos', sub: 'running' },
                 'tienda.service': { desc: 'merch oficial', sub: 'vendiendo' },
                 'chapters.service': { desc: 'nodos locales en varios países', sub: 'expandiendo' },
-                'jobs.service': { desc: 'ofertas laborales', sub: 'contratando' }
+                'jobs.service': { desc: 'ofertas laborales', sub: 'contratando' },
+                'rotito.service': { desc: '¿está roto o soy yo?', sub: 'monitoreando' }
             },
             target: 'comunidad',
             restartSec: 'una birra',
@@ -253,6 +254,7 @@
             emacsMsg: 'acá usamos vim. Vos debés estar perdido.',
             gitMsg: 'En la rama main. Nada para commitear: la comunidad se mantiene sola.',
             timelineLine: 'más de diez años de comunidad, commit por commit.',
+            rotitoLine: 'Todorotómetro: el estado de clouds, ISPs, ARCA y servicios que usamos todos los días. ¿Está roto o soy yo?',
             timelinePage: '/timeline/',
             gitMore: (n) => `… ${n} más`,
             gitFail: 'fatal: no se pudo leer el log',
@@ -464,7 +466,8 @@
                 'blog.service': { desc: 'news and articles', sub: 'running' },
                 'tienda.service': { desc: 'official merch', sub: 'selling' },
                 'chapters.service': { desc: 'local nodes in several countries', sub: 'expanding' },
-                'jobs.service': { desc: 'job offers', sub: 'hiring' }
+                'jobs.service': { desc: 'job offers', sub: 'hiring' },
+                'rotito.service': { desc: 'is it broken or is it me?', sub: 'monitoring' }
             },
             target: 'community',
             restartSec: 'one beer',
@@ -503,6 +506,7 @@
             emacsMsg: 'we use vim here. You must be lost.',
             gitMsg: 'On branch main. Nothing to commit: the community maintains itself.',
             timelineLine: 'more than ten years of community, commit by commit.',
+            rotitoLine: 'Todorotómetro: status of the clouds, ISPs and services we use every day. Is it broken or is it me?',
             timelinePage: '/en/timeline/',
             gitMore: (n) => `… ${n} more`,
             gitFail: 'fatal: could not read the log',
@@ -722,7 +726,8 @@
             'blog.service': { doc: 'https://sysarmy.com/blog/', exec: '/usr/bin/blog --posts' },
             'tienda.service': { doc: 'https://tienda.sysarmy.com/', exec: '/usr/bin/tienda --swag' },
             'chapters.service': { doc: 'https://sysarmy.com/chapters', exec: '/usr/bin/chapters --nodos' },
-            'jobs.service': { doc: 'https://www.linkedin.com/groups/4736196', exec: '/usr/bin/jobs --ofertas' }
+            'jobs.service': { doc: 'https://www.linkedin.com/groups/4736196', exec: '/usr/bin/jobs --ofertas' },
+            'rotito.service': { doc: 'https://rotito.sysarmy.com/', exec: '/usr/bin/rotito --todorotometro' }
         };
         for (const [name, m] of Object.entries(meta)) {
             UNITS[name] = Object.assign({}, S.units[name], m);
@@ -1478,6 +1483,10 @@
         },
         meetup() { linkOut('meetup', 'https://www.meetup.com/sysarmy'); },
         jobs() { linkOut('jobs', 'https://www.linkedin.com/groups/4736196'); },
+        rotito() {
+            line(S.rotitoLine, 't-wrap');
+            linkOut('rotito', 'https://rotito.sysarmy.com/');
+        },
         social() { for (const [l, u] of S.socials) linkOut(l, u); },
         nerdearla() { nerdearla(); },
         about() {
@@ -1512,6 +1521,7 @@
         'irc': 'sysarmy irc',
         'meetup': 'sysarmy meetup',
         'jobs': 'sysarmy jobs',
+        'rotito': 'sysarmy rotito',
         'social': 'sysarmy social',
         'nerdearla': 'sysarmy nerdearla',
         'contacto': 'sysarmy contacto',
