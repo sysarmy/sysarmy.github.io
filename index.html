@@ -16,13 +16,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <title>sysarmy - El soporte de quienes dan soporte</title>
-  <link rel="shortcut icon" href="favicon.png" />
-  <link rel="stylesheet" type="text/css" href="css/styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="shortcut icon" href="/favicon.png" />
+  <link rel="stylesheet" type="text/css" href="/css/tui.css?v=37" />
   <meta name='keywords'
     content='sysadmin, sistemas, desarrollo, developer, administración de sistemas, administrador de sistemas, linux, cloud, docker, kubernetes' />
   <meta name='description' content='sysarmy - Comunidad de Sistemas.' />
-  <meta charset="UTF-8" />
   <meta property="fb:admins" content="ajolo" />
   <meta property="og:description" content="Manpage de la Comunidad de Sistemas." />
   <meta property="og:image" content="https://sysarmy.com/images/logo.png" />
@@ -30,6 +28,10 @@
   <meta property="og:title" content="sysarmy - El soporte de quienes dan soporte" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sysarmy.com/" />
+  <link rel="canonical" href="https://sysarmy.com/" />
+  <link rel="alternate" hreflang="es" href="https://sysarmy.com/" />
+  <link rel="alternate" hreflang="en" href="https://sysarmy.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://sysarmy.com/" />
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@sysarmy">
@@ -41,11 +43,24 @@
 </head>
 
 <body>
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <!-- Icon paths: simple-icons (CC0) via jsDelivr; i-slack and i-linkedin are
+         Font Awesome Free 6.7.2 (CC BY 4.0, https://fontawesome.com/license/free) -->
+    <symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol>
+    <symbol id="i-slack" viewBox="0 0 448 512"><path d="M94.12 315.1c0 25.9-21.16 47.06-47.06 47.06S0 341 0 315.1c0-25.9 21.16-47.06 47.06-47.06h47.06v47.06zm23.72 0c0-25.9 21.16-47.06 47.06-47.06s47.06 21.16 47.06 47.06v117.84c0 25.9-21.16 47.06-47.06 47.06s-47.06-21.16-47.06-47.06V315.1zm47.06-188.98c-25.9 0-47.06-21.16-47.06-47.06S139 32 164.9 32s47.06 21.16 47.06 47.06v47.06H164.9zm0 23.72c25.9 0 47.06 21.16 47.06 47.06s-21.16 47.06-47.06 47.06H47.06C21.16 243.96 0 222.8 0 196.9s21.16-47.06 47.06-47.06H164.9zm188.98 47.06c0-25.9 21.16-47.06 47.06-47.06 25.9 0 47.06 21.16 47.06 47.06s-21.16 47.06-47.06 47.06h-47.06V196.9zm-23.72 0c0 25.9-21.16 47.06-47.06 47.06-25.9 0-47.06-21.16-47.06-47.06V79.06c0-25.9 21.16-47.06 47.06-47.06 25.9 0 47.06 21.16 47.06 47.06V196.9zM283.1 385.88c25.9 0 47.06 21.16 47.06 47.06 0 25.9-21.16 47.06-47.06 47.06-25.9 0-47.06-21.16-47.06-47.06v-47.06h47.06zm0-23.72c-25.9 0-47.06-21.16-47.06-47.06 0-25.9 21.16-47.06 47.06-47.06h117.84c25.9 0 47.06 21.16 47.06 47.06 0 25.9-21.16 47.06-47.06 47.06H283.1z"/></symbol>
+    <symbol id="i-meetup" viewBox="0 0 24 24"><path d="M6.98.555a.518.518 0 0 0-.105.011.53.53 0 1 0 .222 1.04.533.533 0 0 0 .409-.633.531.531 0 0 0-.526-.418zm6.455.638a.984.984 0 0 0-.514.143.99.99 0 1 0 1.02 1.699.99.99 0 0 0 .34-1.36.992.992 0 0 0-.846-.482zm-3.03 2.236a5.029 5.029 0 0 0-4.668 3.248 3.33 3.33 0 0 0-1.46.551 3.374 3.374 0 0 0-.94 4.562 3.634 3.634 0 0 0-.605 4.649 3.603 3.603 0 0 0 2.465 1.597c.018.732.238 1.466.686 2.114a3.9 3.9 0 0 0 5.423.992c.068-.047.12-.106.184-.157.987.881 2.47 1.026 3.607.24a2.91 2.91 0 0 0 1.162-1.69 4.238 4.238 0 0 0 2.584-.739 4.274 4.274 0 0 0 1.19-5.789 2.466 2.466 0 0 0 .433-3.308 2.448 2.448 0 0 0-1.316-.934 4.436 4.436 0 0 0-.776-2.873 4.467 4.467 0 0 0-5.195-1.656 5.106 5.106 0 0 0-2.773-.807zm-5.603.817a.759.759 0 0 0-.423.135.758.758 0 1 0 .863 1.248.757.757 0 0 0 .193-1.055.758.758 0 0 0-.633-.328zm15.994 2.37a.842.842 0 0 0-.47.151.845.845 0 1 0 1.175.215.845.845 0 0 0-.705-.365zm-8.15 1.028c.063 0 .124.005.182.014a.901.901 0 0 1 .45.187c.169.134.273.241.432.393.24.227.414.089.534.02.208-.122.369-.219.984-.208.633.011 1.363.237 1.514 1.317.168 1.199-1.966 4.289-1.817 5.722.106 1.01 1.815.299 1.96 1.22.186 1.198-2.136.753-2.667.493-.832-.408-1.337-1.34-1.12-2.26.16-.688 1.7-3.498 1.757-3.93.059-.44-.177-.476-.324-.484-.19-.01-.34.081-.526.362-.169.255-2.082 4.085-2.248 4.398-.296.56-.67.694-1.044.674-.548-.029-.798-.32-.72-.848.047-.31 1.26-3.049 1.323-3.476.039-.265-.013-.546-.275-.68-.263-.135-.572.07-.664.227-.128.215-1.848 4.706-2.032 5.038-.316.576-.65.76-1.152.784-1.186.056-2.065-.92-1.678-2.116.173-.532 1.316-4.571 1.895-5.599.389-.69 1.468-1.216 2.217-.892.387.167.925.437 1.084.507.366.163.759-.277.913-.412.155-.134.302-.276.49-.357.142-.06.343-.095.532-.094zm10.88 2.057a.468.468 0 0 0-.093.011.467.467 0 0 0-.36.555.47.47 0 0 0 .557.36.47.47 0 0 0 .36-.557.47.47 0 0 0-.464-.37zm-22.518.81a.997.997 0 0 0-.832.434 1 1 0 1 0 1.39-.258 1 1 0 0 0-.558-.176zm21.294 2.094a.635.635 0 0 0-.127.013.627.627 0 0 0-.48.746.628.628 0 0 0 .746.483.628.628 0 0 0 .482-.746.63.63 0 0 0-.621-.496zm-18.24 6.097a.453.453 0 0 0-.092.012.464.464 0 1 0 .195.908.464.464 0 0 0 .356-.553.465.465 0 0 0-.459-.367zm13.675 1.55a1.044 1.044 0 0 0-.583.187 1.047 1.047 0 1 0 1.456.265 1.044 1.044 0 0 0-.873-.451zM11.4 22.154a.643.643 0 0 0-.36.115.646.646 0 0 0-.164.899.646.646 0 0 0 .899.164.646.646 0 0 0 .164-.898.646.646 0 0 0-.54-.28z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+  </svg>
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MW9RRK2" height="0" width="0"
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
-  <a id="adminfest-banner" class="adminfest-banner" href="https://adminfest.com" target="_blank" style="display: none;">
+
+  <a id="adminfest-banner" class="adminfest-banner" href="https://adminfest.com" target="_blank"
+    rel="noopener noreferrer" style="display: none;">
     <span class="adminfest-banner-prompt">~$</span>
     <span class="adminfest-banner-text">
       AdminFest &mdash; Día del SysAdmin: <strong id="adminfest-date"></strong>
@@ -54,146 +69,369 @@
     </span>
     <span class="adminfest-banner-cursor" aria-hidden="true">▋</span>
   </a>
-  <header class="terminal-header">
-    <span class="prompt">~$</span>
-    <input type="text" class="command-input" readonly placeholder="man sysarmy">
-    <span id="lang-selector">
-      <span class="lang-option">es</span>
-      |
-      <span class="lang-option">
-        <a href="en">en</a>
-      </span>
-    </span>
+
+  <header class="statusbar">
+    <nav aria-label="Principal">
+      <span class="sb-brand">[sysarmy]</span>
+      <ul class="sb-windows">
+        <li><a href="#inicio" data-name="0:inicio" class="current" aria-current="true">0<span class="w-t">:inicio</span></a></li>
+        <li><a href="#birras" data-name="1:birras">1<span class="w-t">:birras</span></a></li>
+        <li><a href="#discord" data-name="2:discord">2<span class="w-t">:discord</span></a></li>
+        <li><a href="#chapters" data-name="3:chapters">3<span class="w-t">:chapters</span></a></li>
+        <li><a href="#tienda" data-name="4:tienda">4<span class="w-t">:tienda</span></a></li>
+        <li><a href="#servicios" data-name="5:servicios">5<span class="w-t">:servicios</span></a></li>
+        <li><a href="#shell" data-name="6:shell">6<span class="w-t">:shell</span></a></li>
+        <li><a href="#nerdearla" data-name="7:nerdearla">7<span class="w-t">:nerdearla</span></a></li>
+        <li><a href="#join" data-name="8:join">8<span class="w-t">:join</span></a></li>
+      </ul>
+    </nav>
+    <div class="sb-right">
+      <div class="sb-social" aria-label="Redes">
+        <a href="https://sysar.my/discord" target="_blank" rel="noopener noreferrer"
+          aria-label="discord" title="discord" data-net="discord"><svg aria-hidden="true"><use href="#i-discord"/></svg></a>
+        <a class="opt" href="https://sysar.my/slack" target="_blank" rel="noopener noreferrer"
+          aria-label="slack" title="slack" data-net="slack"><svg aria-hidden="true"><use href="#i-slack"/></svg></a>
+        <a href="https://www.meetup.com/sysarmy" target="_blank" rel="noopener noreferrer"
+          aria-label="meetup" title="meetup" data-net="meetup"><svg aria-hidden="true"><use href="#i-meetup"/></svg></a>
+        <a href="https://youtube.com/sysarmyar" target="_blank" rel="noopener noreferrer"
+          aria-label="youtube" title="youtube" data-net="youtube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a>
+        <a href="https://instagram.com/sysarmy" target="_blank" rel="noopener noreferrer"
+          aria-label="instagram" title="instagram" data-net="instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a>
+        <a href="https://twitter.com/sysarmy" target="_blank" rel="noopener noreferrer"
+          aria-label="x" title="x" data-net="x"><svg aria-hidden="true"><use href="#i-x"/></svg></a>
+        <a class="opt" href="https://www.linkedin.com/groups/4736196/" target="_blank" rel="noopener noreferrer"
+          aria-label="linkedin" title="linkedin" data-net="linkedin"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+      </div>
+      <span class="lang">es | <a href="/en" hreflang="en">en</a></span>
+      <time id="sb-clock" aria-label="hora">--:--</time>
+    </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-background"></div>
-    <div class="hero-background"></div>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <img src="images/10-anios-de-guardia.png" alt="Sysarmy Logo" class="hero-logo">
-      <h1>El soporte de quienes dan soporte</h1>
-      <p>Somos una comunidad de sistemas que hace más de 12 años nuclea a profesionales del área para favorecer el
-        contacto y el intercambio de conocimiento de manera informal.</p>
-      <div class="social-links social-links-hero">
-        <a href="https://sysar.my/discord" target="_blank"><i class="fab fa-discord fa-lg"></i></a>
-        <a href="https://www.meetup.com/sysarmy" target="_blank"><i class="fab fa-meetup fa-lg"></i></a>
-        <a href="https://twitter.com/sysarmy" target="_blank"><i class="fab fa-twitter fa-lg"></i></a>
-        <a href="https://instagram.com/sysarmy" target="_blank"><i class="fab fa-instagram fa-lg"></i></a>
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div>
+          <img src="/images/logo.png" alt="sysarmy" class="hero-logo" width="150">
+          <h1 id="hero-title" aria-label="El soporte de quienes dan soporte"><span
+              id="hero-title-text" aria-hidden="true">El soporte de quienes dan soporte</span></h1>
+          <p class="motto" aria-hidden="true"><span class="motto-prompt">$ </span><span
+              id="motto-text"></span><span class="motto-cursor" aria-hidden="true">▋</span></p>
+          <p class="lede">Comunidad de sistemas e IT desde 2012.</p>
+          <div class="cta-row">
+            <a class="btn" href="https://sysar.my/discord" target="_blank"
+              rel="noopener noreferrer">[ unirme al discord ]</a>
+            <a class="btn" href="https://sysar.my/birras" target="_blank"
+              rel="noopener noreferrer">[ próximas birras ]</a>
+          </div>
+          <p class="hero-stats"><span id="stats-text">10k+ en discord · 6k+ respuestas · 14 años de uptime</span></p>
+        </div>
+        <div class="window hero-window" id="hero-window">
+          <span class="window-title">┤ ~/fotos/birras ├</span>
+          <div class="hc-view" id="hc-view" hidden>
+            <img class="hc-img" alt="" decoding="async">
+            <img class="hc-img" alt="" decoding="async">
+            <span class="hc-scan" aria-hidden="true"></span>
+          </div>
+          <img class="ascii-fallback" id="ascii-fallback" src="/images/photos/birras/adminbirras-01.webp"
+            alt="Foto de una adminbirras" onerror="this.remove()">
+          <p class="sr-only">Comunidad desde 2012. Más de 10.000 miembros en Discord y más de
+            6.000 respuestas por edición en la encuesta de sueldos.</p>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="features">
-    <div class="features-container">
-      <a class="feature-card" href="https://www.meetup.com/sysarmy/" target="_blank">
-        <i class="fas fa-beer fa-2x" style="margin-bottom: 1rem; color: var(--accent-color);"></i>
-        <h3>#AdminBirras</h3>
-        <p>Nos juntamos el primer jueves de cada mes para compartir experiencias y conocimientos en un ambiente
-          relajado.</p>
-      </a>
-      <a class="feature-card" href="https://openqube.io/sueldos" target="_blank">
-        <i class="fas fa-chart-line fa-2x" style="margin-bottom: 1rem; color: var(--accent-color);"></i>
-        <h3>Encuesta de Sueldos</h3>
-        <p>Realizamos la encuesta más grande de sueldos IT en Argentina, con más de 6000 respuestas por edición.
-        </p>
-      </a>
-      <a class="feature-card" href="http://youtube.com/watch?v=JN6WkZE_bIk&list=PLPXjriojfnRWZD-qMcTxQGZtOS_Uj0Amg"
-        target="_blank">
-        <i class="fas fa-microphone fa-2x" style="margin-bottom: 1rem; color: var(--accent-color);"></i>
-        <h3>No hay backup</h3>
-        <p>Nuestro podcast mensual donde repasamos las noticias del mundo Linux, sistemas y tecnología.</p>
-      </a>
-    </div>
-    <br>
-    <div class="features-container">
-      <a class="feature-card" href="https://sysarmy.com/blog/" target="_blank">
-        <i class="fa-solid fa-rss fa-2x" style="margin-bottom: 1rem; color: var(--accent-color);"></i>
-        <h3>Blog</h3>
-        <p>En nuestro blog publicamos novedades y artículos relacionados a nuestra comunidad y tecnología en
-          general.</p>
-      </a>
-      <a class="feature-card" href="https://tienda.sysarmy.com/" target="_blank">
-        <i class="fa-solid fa-shop fa-2x" style="margin-bottom: 1rem; color: var(--accent-color);"></i>
-        <h3>Tienda online</h3>
-        <p>Lo querés. Lo necesitas. Lo tenés en la tienda online de @sysarmy.</p>
-      </a>
-      <a class="feature-card" href="https://timeline.sysarmy.com/" target="_blank">
-        <i class="fa-solid fa-timeline fa-2x" style="margin-bottom: 1rem; color: var(--accent-color);"></i>
-        <h3>Timeline</h3>
-        <p>Más de 12 años de comunidad no son en vano. Revisá todas las cosas que pasaron en nuestro timeline.
-        </p>
-      </a>
-    </div>
-    <br>
-    <div class="features-container">
-      <a class="feature-card" href="chapters">
-        <i class="fa-solid fa-earth-americas fa-2x" style="margin-bottom: 1rem; color: var(--accent-color);"></i>
-        <h3>Chapters</h3>
-        <p>Nuestra comunidad se extiende por todo el mundo. Encontrá el chapter más cercano a vos.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="stats">
-    <div class="stats-grid">
-      <div class="stat-item">
-        <h4>+9500</h4>
-        <p>Miembros en Discord</p>
+    <section class="block band sec" id="birras" aria-labelledby="birras-title">
+      <div class="sec-bar" aria-hidden="true"><span class="sec-idx"> 01 </span><span
+          class="sec-name">adminbirras</span><span class="sec-rule"></span><span
+          class="sec-cmd">crontab -l</span></div>
+      <div class="block-inner">
+        <div class="band-grid">
+          <div>
+            <p class="cmdline">crontab -l</p>
+            <h2 id="birras-title">#AdminBirras</h2>
+            <p class="lede">La meetup original de sysarmy: el primer jueves de cada
+              mes, desde las 19 hasta que nos echen. Sin charlas, sin slides, sin
+              agenda: birras y gente del palo.</p>
+            <p class="lede">Para sysadmins, devs, DBAs, infosec, networking o lo que
+              sea de sistemas. Y si te interesa el tema, también.</p>
+            <div class="cta-row">
+              <a class="btn" href="https://sysar.my/birras" target="_blank"
+                rel="noopener noreferrer">[ anotarme en meetup ]</a>
+            </div>
+            <p class="band-note">Fecha y lugar se confirman en Meetup. ¿No estás en
+              Buenos Aires? Varios <a href="#chapters">chapters</a> arman sus propias
+              birras ↓</p>
+          </div>
+          <div class="window" id="birras-window">
+            <span class="window-title">┤ crontab -l ├</span>
+            <div class="crontab">
+              <pre class="cron-lines"># m  h   dom  mon  dow  command
+  0  19  1-7  *    4    /usr/local/bin/adminbirras --hasta-que-nos-echen<span class="cron-cursor" aria-hidden="true">▋</span></pre>
+              <p class="cron-note"># sí, ya sabemos que cron hace OR entre dom y dow. no nos escribas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-sheet hidden" id="birras-sheet" aria-label="fotos de adminbirras"></div>
       </div>
-      <div class="stat-item">
-        <h4>+6000</h4>
-        <p>Respuestas en Encuestas</p>
-      </div>
-      <div class="stat-item">
-        <h4>12+</h4>
-        <p>Años de Comunidad</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="hero nerdearla-hero">
-    <div class="hero-background nerdearla-bg"></div>
-    <div class="hero-background nerdearla-bg"></div>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <a href="https://nerdear.la?utm_source=sysarmy" target="_blank">
-        <img alt="Logo Nerdearla" src="https://backstage.nerdearla.com/static/images/logo.png"
-          style="max-width: 25em;" />
-      </a>
-      <p style="font-size: 1.2rem; margin-bottom: 2rem;">Como comunidad organizamos Nerdearla, el evento de
-        tecnología gratuito más grande de Iberoamérica.</p>
-      <a href="https://nerdear.la" target="_blank" class="cta-button" style="font-size: 1.2rem;">
-        <i class="fas fa-external-link-alt"></i> Conocer más
-      </a>
-    </div>
-  </section>
+    <section class="block band sec sec-alt" id="discord" aria-labelledby="discord-title">
+      <div class="sec-bar" aria-hidden="true"><span class="sec-idx"> 02 </span><span
+          class="sec-name">discord</span><span class="sec-rule"></span><span
+          class="sec-cmd">ls /dev/discord</span></div>
+      <div class="block-inner">
+        <div class="band-grid">
+          <div>
+            <p class="cmdline">ls /dev/discord</p>
+            <h2 id="discord-title">Discord</h2>
+            <p class="lede">Acá vive la comunidad día a día: preguntas técnicas, laburo,
+              off-topic y lo que venga. Más de 11 mil personas adentro.</p>
+          </div>
+          <div>
+        <!-- Canales destacados del Discord: para editar/agregar uno, copiá un <li>,
+             cambiá data-slug (nombre del archivo en /dev/discord), data-name (nombre
+             visible, con emoji), data-topic y el data-note opcional (borrarlo si no aplica).
+             El contenido del panel de detalle inicial corresponde al primer canal. -->
+        <div class="window dc-win" id="discord-win">
+          <span class="window-title">┤ discord: sysarmy ├</span>
+          <div class="dc-panes">
+            <ul class="dc-list" id="dc-list" role="listbox" aria-label="canales destacados">
+              <li class="dc-ch dc-sel" role="option" aria-selected="true" tabindex="0"
+                data-slug="sysarmy" data-name="sysarmy🔥"
+                data-topic="El canal general. Acá se charla todos los días de lo que venga."># sysarmy🔥</li>
+              <li class="dc-ch" role="option" aria-selected="false" tabindex="-1"
+                data-slug="help" data-name="help🦮"
+                data-topic="Preguntas técnicas y ayuda en general. Seguro alguien ya rompió lo mismo."># help🦮</li>
+              <li class="dc-ch" role="option" aria-selected="false" tabindex="-1"
+                data-slug="gaming" data-name="gaming👾"
+                data-topic="Juegos de todo tipo. Para cuando el deploy tarda."># gaming👾</li>
+              <li class="dc-ch" role="option" aria-selected="false" tabindex="-1"
+                data-slug="yelling" data-name="yelling🌋"
+                data-topic="SOLO MAYÚSCULAS. PARA DESAHOGARSE CUANDO SE CAE PROD."># yelling🌋</li>
+              <li class="dc-ch" role="option" aria-selected="false" tabindex="-1"
+                data-slug="timbarmy" data-name="timbarmy💸💸💸"
+                data-topic="Dinero e inversiones. Ojo: acá nadie es asesor financiero."># timbarmy💸💸💸</li>
+              <li class="dc-ch" role="option" aria-selected="false" tabindex="-1"
+                data-slug="morfarmy" data-name="morfarmy🍔"
+                data-topic="Comida: recomendaciones, recetas y datos gastronómicos."># morfarmy🍔</li>
+            </ul>
+            <div class="dc-detail" id="dc-detail">
+              <p class="dc-name" id="dc-name"># sysarmy🔥</p>
+              <p class="dc-topic" id="dc-topic">El canal general. Acá se charla todos los días de lo que venga.</p>
+              <p class="dc-note" id="dc-note" hidden></p>
+              <a class="btn" href="https://sysar.my/discord" target="_blank"
+                rel="noopener noreferrer">[ unirme al discord ]</a>
+            </div>
+          </div>
+          <p class="dc-footer">6 canales destacados · hay muchos más adentro</p>
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section class="cta">
-    <h2>Unite a la comunidad</h2>
-    <div class="cta-buttons">
-      <a href="https://sysar.my/discord" class="cta-button" target="_blank"><i class="fab fa-discord"></i>
-        Discord</a>
-      <a href="https://meetup.com/sysarmy" class="cta-button" target="_blank"><i class="fas fa-users"></i>
-        Meetup</a>
-    </div>
-  </section>
+    <section class="block band sec" id="chapters" aria-labelledby="chapters-title">
+      <div class="sec-bar" aria-hidden="true"><span class="sec-idx"> 03 </span><span
+          class="sec-name">chapters</span><span class="sec-rule"></span><span
+          class="sec-cmd">ls -l ~/chapters/</span></div>
+      <div class="block-inner">
+        <div class="band-grid">
+        <div>
+          <p class="cmdline">ls -l ~/chapters/</p>
+          <h2 id="chapters-title">Una comunidad, muchas ciudades</h2>
+          <p class="lede">Los chapters son grupos locales de sysarmy: misma onda, birras
+            propias. Cada uno organiza sus meetups y tiene su propio canal para la
+            gente de su ciudad.</p>
+          <p class="band-count" id="chapters-count" hidden></p>
+          <div class="cta-row">
+            <a class="btn" href="/chapters">[ ver chapters ]</a>
+            <a class="btn" href="mailto:root@sysarmy.com?subject=Quiero%20armar%20un%20chapter">[ armar un chapter ]</a>
+          </div>
+          <p class="band-note">¿No hay chapter en tu ciudad? Escribinos a
+            <a href="mailto:root@sysarmy.com">root@sysarmy.com</a> y lo armamos.</p>
+        </div>
+        <div class="window" id="chapters-window">
+          <span class="window-title">┤ ~/chapters ├</span>
+          <div class="chapters-ls" id="chapters-ls">
+            <span class="ls-total">cargando chapters…</span>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block band sec sec-alt" id="tienda" aria-labelledby="tienda-title">
+      <div class="sec-bar" aria-hidden="true"><span class="sec-idx"> 04 </span><span
+          class="sec-name">tienda</span><span class="sec-rule"></span><span
+          class="sec-cmd">apt install merch</span></div>
+      <div class="block-inner">
+        <div class="band-grid">
+        <div>
+          <p class="cmdline">apt install merch</p>
+          <h2 id="tienda-title">Lo querés. Lo necesitás.</h2>
+          <p class="lede">Remeras, stickers, gorras y herramientas de sysarmy y
+            Nerdearla. Los chistes internos de tu equipo, ahora en algodón.</p>
+          <div class="cta-row">
+            <a class="btn" href="https://tienda.sysarmy.com/" target="_blank"
+              rel="noopener noreferrer">[ ir a la tienda ]</a>
+          </div>
+        </div>
+        <!-- Para cambiar un producto: subí la imagen a images/tienda/, actualizá
+             el href con la URL del producto en tienda.sysarmy.com y el texto
+             del label. -->
+        <div class="tienda-grid">
+          <a class="tile" href="https://tienda.sysarmy.com/productos/era-el-dns/"
+            target="_blank" rel="noopener noreferrer">
+            <img src="/images/tienda/era-el-dns.jpg" alt="Remera Era el DNS" loading="lazy" decoding="async">
+            <span>era-el-dns</span>
+          </a>
+          <a class="tile" href="https://tienda.sysarmy.com/productos/no-hay-backup/"
+            target="_blank" rel="noopener noreferrer">
+            <img src="/images/tienda/no-hay-backup.webp" alt="Remera No hay backup" loading="lazy" decoding="async">
+            <span>no-hay-backup</span>
+          </a>
+          <a class="tile" href="https://tienda.sysarmy.com/productos/0-days-without-incidents/"
+            target="_blank" rel="noopener noreferrer">
+            <img src="/images/tienda/0-days-without-incidents.webp" alt="Remera 0 days without incidents" loading="lazy" decoding="async">
+            <span>0-days-without-incidents</span>
+          </a>
+          <a class="tile" href="https://tienda.sysarmy.com/productos/sysarmy-knife/"
+            target="_blank" rel="noopener noreferrer">
+            <img src="/images/tienda/sysarmy-knife.jpg" alt="Sysarmy Knife" loading="lazy" decoding="async">
+            <span>sysarmy-knife</span>
+          </a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block sec" id="servicios" aria-labelledby="services-title">
+      <div class="sec-bar" aria-hidden="true"><span class="sec-idx"> 05 </span><span
+          class="sec-name">servicios</span><span class="sec-rule"></span><span
+          class="sec-cmd">systemctl list-units</span></div>
+      <div class="block-inner">
+        <h2 id="services-title" class="cmdline">systemctl list-units --type=comunidad</h2>
+        <div class="units">
+        <div class="units-head" aria-hidden="true">
+          <span>UNIT</span><span>ACTIVE</span><span class="u-desc">DESCRIPCIÓN</span>
+        </div>
+        <a class="unit" href="https://openqube.io/sueldos" target="_blank" rel="noopener noreferrer">
+          <span class="u-name">encuesta-sueldos.service</span>
+          <span class="u-active">active (running)</span>
+          <span class="u-desc">la encuesta de sueldos IT más grande de Argentina <span class="u-ext">↗</span></span>
+        </a>
+        <a class="unit" href="https://youtube.com/sysarmyar" target="_blank" rel="noopener noreferrer">
+          <span class="u-name">no-hay-backup.service</span>
+          <span class="u-active">active (grabando)</span>
+          <span class="u-desc">podcast mensual <span class="u-ext">↗</span></span>
+        </a>
+        <a class="unit" href="https://sysarmy.com/blog/" target="_blank" rel="noopener noreferrer">
+          <span class="u-name">blog.service</span>
+          <span class="u-active">active (running)</span>
+          <span class="u-desc">novedades y artículos <span class="u-ext">↗</span></span>
+        </a>
+        <a class="unit" href="https://www.linkedin.com/groups/4736196" target="_blank" rel="noopener noreferrer">
+          <span class="u-name">jobs.service</span>
+          <span class="u-active">active (contratando)</span>
+          <span class="u-desc">ofertas laborales <span class="u-ext">↗</span></span>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block sec sec-alt" id="shell" aria-labelledby="terminal-title">
+      <div class="sec-bar" aria-hidden="true"><span class="sec-idx"> 06 </span><span
+          class="sec-name">shell</span><span class="sec-rule"></span><span
+          class="sec-cmd">ssh comunidad@sysarmy</span></div>
+      <div class="block-inner">
+        <h2 id="terminal-title" class="cmdline">ssh comunidad@sysarmy</h2>
+        <div class="window term" id="term">
+        <span class="window-title" id="term-title">┤ visitante@sysarmy: ~ ├</span>
+        <div class="term-screen" id="term-screen">
+          <div class="term-output" id="term-output" role="log" aria-live="polite"></div>
+          <div class="term-line" id="term-line">
+            <label class="term-prompt" for="term-input" id="term-prompt"></label>
+            <input class="term-input" id="term-input" type="text" autocomplete="off"
+              autocapitalize="off" spellcheck="false" enterkeyhint="send"
+              aria-label="entrada de terminal">
+          </div>
+        </div>
+      </div>
+        <div class="term-chips" id="term-chips" aria-label="comandos rápidos"></div>
+      </div>
+    </section>
+
+
+    <section class="nerdearla sec" id="nerdearla" aria-labelledby="nerd-title">
+      <div class="sec-bar nerd-bar" aria-hidden="true"><span class="sec-idx"> 07 </span><span
+          class="sec-name"><img class="sec-mark" src="/images/nerdearla-nerd.webp" alt=""
+            width="18" height="18">nerdearla</span><span class="sec-rule"></span><span
+          class="sec-cmd">./nerdearla --start</span></div>
+      <div class="nerdearla-inner">
+        <h2 id="nerd-title" class="nerd-title"><img class="nerd-logo" src="/images/nerdearla-logo.webp"
+            alt="Nerdearla"></h2>
+        <div class="nerd-copy">
+          <p>Nerdearla es el evento de tecnología gratuito más grande de Hispanoamérica:
+            charlas, talleres y comunidad, presencial y por streaming.</p>
+          <p>Se hace en Argentina, Chile, España y México, y es 100% gratis desde la
+            primera edición. Lo organizamos desde sysarmy desde 2014.</p>
+        </div>
+        <div class="nerd-facts">
+          <div class="nerd-fact red"><span class="nf-num">100%</span><span class="nf-label">gratis</span></div>
+          <div class="nerd-fact teal"><span class="nf-num">4</span><span class="nf-label">países + streaming</span></div>
+          <div class="nerd-fact black"><span class="nf-num">400+</span><span class="nf-label">speakers por año</span></div>
+        </div>
+        <div class="nerd-photos hidden" id="nerd-photos" aria-label="fotos de Nerdearla"></div>
+        <a class="nerd-cta" href="https://nerdearla.com/?utm_source=sysarmy" target="_blank"
+          rel="noopener noreferrer"><img class="cta-mark" src="/images/nerdearla-nerd.webp" alt=""
+            width="22" height="22">Conocé Nerdearla →</a>
+      </div>
+      <div class="nerd-tape" aria-hidden="true"><div class="nerd-tape-inner"></div></div>
+    </section>
+
+    <section class="block join sec" id="join" aria-labelledby="join-title">
+      <div class="sec-bar" aria-hidden="true"><span class="sec-idx"> 08 </span><span
+          class="sec-name">join</span><span class="sec-rule"></span><span
+          class="sec-cmd">join</span></div>
+      <div class="block-inner">
+        <h2 id="join-title" class="cmdline">join</h2>
+        <div class="whatis">
+          <p class="whatis-cmd"><span class="t-dim">$</span> whatis sysarmy</p>
+          <p class="whatis-out">sysarmy (7) - comunidad de gente de sistemas, IT y afines</p>
+          <p class="whatis-body">Gente que trabaja en tecnología (o cerca), con intereses parecidos, que se junta
+            a compartir: online en Discord, Slack e IRC, y en persona en las
+            <a href="#birras">AdminBirras</a> y en <a href="#nerdearla">Nerdearla</a>. La comunidad la hacen
+            quienes participan. Para sumarte alcanza con entrar y saludar.</p>
+        </div>
+      <ul class="join-list">
+        <li><a href="https://sysar.my/discord" target="_blank" rel="noopener noreferrer"><span>discord</span><span>sysar.my/discord ↗</span></a></li>
+        <li><a href="https://sysar.my/slack" target="_blank" rel="noopener noreferrer"><span>slack</span><span>sysar.my/slack ↗</span></a></li>
+        <li><a href="https://web.libera.chat/#sysarmy" target="_blank" rel="noopener noreferrer"><span>irc</span><span>#sysarmy @ libera.chat ↗</span></a></li>
+        <li><a href="https://www.meetup.com/sysarmy" target="_blank" rel="noopener noreferrer"><span>meetup</span><span>meetup.com/sysarmy ↗</span></a></li>
+      </ul>
+      <p class="join-note">¿No hay chapter en tu ciudad? Armalo con nosotros:
+        <a href="mailto:root@sysarmy.com">root@sysarmy.com</a></p>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <p>sysarmy <span id="current-year">2025</span> - root@sysarmy.com</p>
-    <div class="social-links">
-      <a href="https://sysar.my/discord" target="_blank"><i class="fab fa-discord fa-lg"></i></a>
-      <a href="https://www.meetup.com/sysarmy" target="_blank"><i class="fab fa-meetup fa-lg"></i></a>
-      <a href="https://twitter.com/sysarmy" target="_blank"><i class="fab fa-twitter fa-lg"></i></a>
-      <a href="https://youtube.com/sysarmyar" target="_blank"><i class="fab fa-youtube fa-lg"></i></a>
-      <a href="https://instagram.com/sysarmy" target="_blank"><i class="fab fa-instagram fa-lg"></i></a>
-      <a href="https://www.linkedin.com/groups/4736196/" target="_blank"><i class="fab fa-linkedin fa-lg"></i></a>
-    </div>
+    <p>sysarmy © 2012–<span id="current-year">2025</span> ·
+      <a href="mailto:root@sysarmy.com">root@sysarmy.com</a></p>
+    <p class="foot-links">
+      <a href="https://sysar.my/discord" target="_blank" rel="noopener noreferrer">discord</a><span class="sep">·</span>
+      <a href="https://www.meetup.com/sysarmy" target="_blank" rel="noopener noreferrer">meetup</a><span class="sep">·</span>
+      <a href="https://web.libera.chat/#sysarmy" target="_blank" rel="noopener noreferrer">irc</a><span class="sep">·</span>
+      <a href="https://twitter.com/sysarmy" target="_blank" rel="noopener noreferrer">x/twitter</a><span class="sep">·</span>
+      <a href="https://youtube.com/sysarmyar" target="_blank" rel="noopener noreferrer">youtube</a><span class="sep">·</span>
+      <a href="https://instagram.com/sysarmy" target="_blank" rel="noopener noreferrer">instagram</a><span class="sep">·</span>
+      <a href="https://www.linkedin.com/groups/4736196/" target="_blank" rel="noopener noreferrer">linkedin</a><span class="sep">·</span>
+      <a href="https://github.com/sysarmy" target="_blank" rel="noopener noreferrer">github</a>
+    </p>
   </footer>
-  <a id="floating-promo" href="https://sysar.my/birras" target="_blank">
-    <img id="floating-promo-img" src="images/server-adminbirras.png" alt="#AdminBirras" class="logo-fixed">
-  </a>
-  <script src="js/main.js"></script>
+
+  <script src="/js/site.js?v=37"></script>
+  <script src="/js/terminal.js?v=37"></script>
 </body>
 
 </html>
