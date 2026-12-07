@@ -554,7 +554,12 @@
     const USER = 'visitante';
     const HOST = 'sysarmy';
     const HOME = '/home/visitante';
-    const BOOT_DATE = new Date(2012, 0, 1);
+    const BOOT_DATE = window.SYSARMY_BIRTH || new Date(2012, 6, 17);
+    const yearsUp = () => {
+        const now = new Date();
+        const before = now.getMonth() < BOOT_DATE.getMonth() || (now.getMonth() === BOOT_DATE.getMonth() && now.getDate() < BOOT_DATE.getDate());
+        return now.getFullYear() - BOOT_DATE.getFullYear() - (before ? 1 : 0);
+    };
 
     // ---------- output helpers ----------
 
@@ -819,10 +824,10 @@
                     owner: 'root', mode: '-rw-------', noread: true, mtime: new Date(2016, 0, 1)
                 })
             }, { mtime: MT_AGO(45) })
-        }, { mtime: new Date(2012, 0, 1) }),
+        }, { mtime: BOOT_DATE }),
         'etc': D({
             'motd': F(motdTxt, { mtime: new Date(2019, 2, 14) }),
-            'hostname': F(['sysarmy'], { mtime: new Date(2012, 0, 1) }),
+            'hostname': F(['sysarmy'], { mtime: BOOT_DATE }),
             'passwd': F(passwdTxt, { mtime: new Date(2021, 5, 9) }),
             'sudoers': F(['root ALL=(ALL:ALL) ALL'], {
                 mode: '-r--r-----', noread: true, mtime: new Date(2018, 1, 28)
@@ -838,16 +843,16 @@
             }, { mtime: MT_NOW })
         }),
         'backups': D({
-            '.no_hay_backup': F([S.backupFile], { mtime: new Date(2012, 0, 2) })
-        }, { mtime: new Date(2012, 0, 1) }),
-        'root': D({}, { mode: 'drwx------', noread: true, mtime: new Date(2012, 0, 1) }),
+            '.no_hay_backup': F([S.backupFile], { mtime: new Date(2012, 6, 18) })
+        }, { mtime: BOOT_DATE }),
+        'root': D({}, { mode: 'drwx------', noread: true, mtime: BOOT_DATE }),
         'dev': D({
             'discord': D({}, { group: 'discord', mtime: MT_NOW })
-        }, { mtime: new Date(2012, 0, 1) }),
+        }, { mtime: BOOT_DATE }),
         'tmp': D({}, { mode: 'drwxrwxrwt', mtime: MT_AGO(2) }),
         'usr': D({
-            'bin': D({}, { mtime: new Date(2012, 0, 1) })
-        }, { mtime: new Date(2012, 0, 1) })
+            'bin': D({}, { mtime: BOOT_DATE })
+        }, { mtime: BOOT_DATE })
     });
 
     // ~ and everything in it belongs to visitante (except root-owned .flag)
@@ -1697,7 +1702,7 @@
                     div.textContent = `● ${unit} - ${u.desc}`;
                     output.append(div);
                     line(`   Loaded: loaded (/etc/systemd/system/${unit}; enabled; preset: enabled)`);
-                    line(`   Active: active (running) since Sun 2012-01-01 00:00:01 UTC; ${Math.floor((Date.now() - BOOT_DATE) / (365.25 * 86400000))} ${S.yearsWord} ago`);
+                    line(`   Active: active (running) since Tue 2012-07-17 00:00:01 UTC; ${yearsUp()} ${S.yearsWord} ago`);
                     const doc = document.createElement('div');
                     doc.append(document.createTextNode('     Docs: '));
                     const a = document.createElement('a');
@@ -1756,7 +1761,7 @@
         uname: { desc: S.descs.uname, group: 'sys',
             run(args) {
                 if (args.includes('-a') || args.includes('--all')) {
-                    line('Linux sysarmy 6.12.0-sysarmy #2012 SMP PREEMPT_DYNAMIC Wed Jan  1 00:00:00 UTC 2012 x86_64 GNU/Linux');
+                    line('Linux sysarmy 6.12.0-sysarmy #2012 SMP PREEMPT_DYNAMIC Tue Jul 17 00:00:00 UTC 2012 x86_64 GNU/Linux');
                 } else {
                     line('Linux');
                 }

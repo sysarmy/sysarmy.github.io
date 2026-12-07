@@ -7,12 +7,23 @@ const REDUCED_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').mat
 
 const LANG = (document.documentElement.lang || 'es').toLowerCase().split('-')[0];
 
-const YEARS_SINCE_2012 = Math.floor((Date.now() - new Date(2012, 0, 1).getTime()) / (365.25 * 86400000));
+// sysarmy was born on 2012-07-17: every uptime / "N años" on the site derives from this.
+const SYSARMY_BIRTH = new Date(2012, 6, 17);
+window.SYSARMY_BIRTH = SYSARMY_BIRTH;
+
+function yearsSinceBirth(now = new Date()) {
+    let years = now.getFullYear() - SYSARMY_BIRTH.getFullYear();
+    const beforeAnniversary = now.getMonth() < SYSARMY_BIRTH.getMonth()
+        || (now.getMonth() === SYSARMY_BIRTH.getMonth() && now.getDate() < SYSARMY_BIRTH.getDate());
+    return beforeAnniversary ? years - 1 : years;
+}
+
+const YEARS_SINCE_BIRTH = yearsSinceBirth();
 
 const STRINGS = {
     es: {
         motto: [
-            `rompiendo producción hace ${YEARS_SINCE_2012} años`,
+            `rompiendo producción hace ${YEARS_SINCE_BIRTH} años`,
             'nunca deployamos un viernes',
             'el que no tiene backup no tiene datos',
             'funciona en mi máquina',
@@ -36,7 +47,7 @@ const STRINGS = {
     },
     en: {
         motto: [
-            `breaking production for ${YEARS_SINCE_2012} years`,
+            `breaking production for ${YEARS_SINCE_BIRTH} years`,
             'we never deploy on Fridays',
             'no backup, no data',
             'works on my machine',
@@ -235,7 +246,7 @@ function setupHeroScramble() {
     scramble(h1);
     const stats = document.getElementById('stats-text');
     if (stats) {
-        stats.textContent = stats.textContent.replace(S.yearsRe, S.yearsFmt(YEARS_SINCE_2012));
+        stats.textContent = stats.textContent.replace(S.yearsRe, S.yearsFmt(YEARS_SINCE_BIRTH));
         const hero = document.querySelector('.hero');
         let done = false;
         if ('IntersectionObserver' in window && hero) {
