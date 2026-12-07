@@ -83,6 +83,38 @@ window.sysarmyChapters = function () {
     return chaptersFetch;
 };
 
+// ---------- timeline data (shared with js/timeline.js and js/terminal.js) ----------
+
+let timelineFetch = null;
+
+window.sysarmyTimeline = function () {
+    if (!timelineFetch) {
+        timelineFetch = fetch('/timeline/data.json')
+            .then((res) => {
+                if (!res.ok) throw new Error(res.status);
+                return res.json();
+            })
+            .then((data) => {
+                if (LANG !== 'en') return { data, en: {} };
+                return fetch('/timeline/en.json')
+                    .then((res) => res.ok ? res.json() : {})
+                    .then((en) => ({ data, en }));
+            })
+            .catch((err) => {
+                timelineFetch = null;
+                throw err;
+            });
+    }
+    return timelineFetch;
+};
+
+// Deterministic 7-char pseudo commit hash (shared page/terminal)
+window.sysarmyHash = function (s) {
+    let h = 5381;
+    for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
+    return h.toString(16).padStart(8, '0').slice(0, 7);
+};
+
 // Last Friday of a given month (month is 0-indexed)
 function lastFridayOfMonth(year, month) {
     const date = new Date(year, month + 1, 0);

@@ -252,6 +252,10 @@
             nanoMsg: 'nano: no está instalado. Usá vim, como la gente.',
             emacsMsg: 'acá usamos vim. Vos debés estar perdido.',
             gitMsg: 'En la rama main. Nada para commitear: la comunidad se mantiene sola.',
+            timelineLine: 'más de diez años de comunidad, commit por commit.',
+            timelinePage: '/timeline/',
+            gitMore: (n) => `… ${n} más`,
+            gitFail: 'fatal: no se pudo leer el log',
             aptMerch: [
                 'Leyendo lista de paquetes… Hecho',
                 'El paquete merch no está en los repos. Está en otro lado:'
@@ -498,6 +502,10 @@
             nanoMsg: 'nano: not installed. Use vim, like people.',
             emacsMsg: 'we use vim here. You must be lost.',
             gitMsg: 'On branch main. Nothing to commit: the community maintains itself.',
+            timelineLine: 'more than ten years of community, commit by commit.',
+            timelinePage: '/en/timeline/',
+            gitMore: (n) => `… ${n} more`,
+            gitFail: 'fatal: could not read the log',
             aptMerch: [
                 'Reading package lists… Done',
                 'Package merch is not in the repos. It is somewhere else:'
@@ -1459,6 +1467,10 @@
             }
             linkOut('discord', DISCORD_INVITE);
         },
+        timeline() {
+            line(S.timelineLine, 't-wrap');
+            linkOut('timeline', S.timelinePage);
+        },
         slack() { linkOut('slack', 'https://sysar.my/slack'); },
         irc() {
             line(S.ircLine, 't-wrap');
@@ -1495,6 +1507,7 @@
         'blog': 'sysarmy blog',
         'tienda': 'sysarmy tienda',
         'discord': 'sysarmy discord',
+        'timeline': 'sysarmy timeline',
         'slack': 'sysarmy slack',
         'irc': 'sysarmy irc',
         'meetup': 'sysarmy meetup',
@@ -1744,7 +1757,20 @@
         },
         nano: { desc: S.descs.nano, group: 'otros', run: () => line(S.nanoMsg, 't-wrap') },
         emacs: { desc: S.descs.emacs, group: 'otros', run: () => line(S.emacsMsg, 't-wrap') },
-        git: { desc: S.descs.git, group: 'otros', run: () => line(S.gitMsg, 't-wrap') },
+        git: { desc: S.descs.git, group: 'otros',
+            run(args) {
+                if (args[0] !== 'log') { line(S.gitMsg, 't-wrap'); return; }
+                const rev = args.includes('--reverse');
+                return window.sysarmyTimeline().then(({ data, en }) => {
+                    const list = rev ? data.items.slice(0, 10) : data.items.slice(-10).reverse();
+                    for (const it of list) {
+                        const ov = en[it.id] || {};
+                        line(`${window.sysarmyHash(it.slug)} ${it.date} ${ov.title || it.title}`, 't-wrap');
+                    }
+                    linkOut(S.gitMore(data.items.length - 10) + ':', S.timelinePage, S.timelinePage);
+                }).catch(() => line(S.gitFail, 't-wrap'));
+            }
+        },
         apt: { desc: S.descs.apt, group: 'sys',
             run(args) {
                 if (args[0] === 'install' && args[1] === 'merch') {

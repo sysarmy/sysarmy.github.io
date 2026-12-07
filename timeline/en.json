@@ -1,0 +1,684 @@
+{
+ "37": {
+  "title": "AdminFest 2012 – Tears"
+ },
+ "40": {
+  "title": "AdminFest 2012 – Slide"
+ },
+ "67": {
+  "title": "The first email goes out to the mailing list"
+ },
+ "200": {
+  "title": "LCDTM (La Captcha De Tu Madre)",
+  "text": [
+   "Our little tribute to nic.ar's old captchas"
+  ]
+ },
+ "42": {
+  "title": "Poster session at PyConAr 2012",
+  "text": [
+   "Our first public poster"
+  ]
+ },
+ "207": {
+  "title": "Alternative poster for PyConAr 2012",
+  "text": [
+   "It never made it to the printer."
+  ]
+ },
+ "52": {
+  "title": "Lightning talk at BSDDay"
+ },
+ "197": {
+  "title": "Sticker lettered by @jedux"
+ },
+ "203": {
+  "text": [
+   "Yes, we did it first."
+  ]
+ },
+ "62": {
+  "title": "First #AdminBirras",
+  "text": [
+   "Sugar Bar – December 2012"
+  ]
+ },
+ "180": {
+  "title": "Emacs and its shortcuts"
+ },
+ "210": {
+  "title": "Sudo for everyone ⚽️"
+ },
+ "70": {
+  "title": "First landing page",
+  "text": [
+   "What came next wasn't much better."
+  ]
+ },
+ "84": {
+  "title": "Pickup football game (1/2)",
+  "text": [
+   "It's not all consoles 🖥 and beers 🍺."
+  ]
+ },
+ "191": {
+  "text": [
+   "He'd throw everything onto the network."
+  ]
+ },
+ "213": {
+  "title": "SysConf 13 – Happy Servers",
+  "text": [
+   "The father of Nerdearla"
+  ]
+ },
+ "77": {
+  "title": "The LinkedIn group is created",
+  "text": [
+   "So more people can start finding jobs"
+  ]
+ },
+ "956": {
+  "text": [
+   "This is what our website looked like"
+  ]
+ },
+ "159": {
+  "title": "First batch of stickers",
+  "text": [
+   "Can't find them anymore."
+  ]
+ },
+ "500": {
+  "title": "/join from a BlackBerry"
+ },
+ "502": {
+  "title": "Download it via torrent"
+ },
+ "473": {
+  "title": "Polémica en /var - 2013 pilot"
+ },
+ "620": {
+  "title": "Meetup with Igor Sysoev, creator of nginx"
+ },
+ "73": {
+  "title": "The longest-lived and most boring home page in history goes live"
+ },
+ "234": {
+  "title": "Nerdearla 2014 invitation banner"
+ },
+ "589": {
+  "title": "Certificate of attendance – Nerdearla 2014"
+ },
+ "237": {
+  "title": "Nerdearla in the DC",
+  "text": [
+   "An anonymous admin wearing their Nerdearla 2014 shirt in the data center"
+  ]
+ },
+ "876": {
+  "title": "AdminBirras June 2014"
+ },
+ "255": {
+  "text": [
+   "Ramón showed up for the first time at Ekoparty 2014.",
+   "Backstage:"
+  ]
+ },
+ "258": {
+  "title": "Chown it"
+ },
+ "261": {
+  "title": "Pickup football game (2/2)"
+ },
+ "264": {
+  "title": "New batch of 2015 shirts"
+ },
+ "270": {
+  "title": "Nerdearla 2015 banner"
+ },
+ "275": {
+  "title": "Bitter worker"
+ },
+ "278": {
+  "title": "AdminBirras May 2015",
+  "text": [
+   "Warm-up before Nerdearla 2015"
+  ]
+ },
+ "281": {
+  "text": [
+   "The best app to generate excuses and RCAs"
+  ]
+ },
+ "287": {
+  "title": "Git talk at Educación IT",
+  "text": [
+   "Qlixed and Edu taught a class on using git at Educación IT."
+  ]
+ },
+ "284": {
+  "title": "Reply in moderation"
+ },
+ "290": {
+  "title": "Print tests",
+  "text": [
+   "Calibrating the first iteration of the ticketing system"
+  ]
+ },
+ "300": {
+  "title": "Linus and his sysarmy shirt"
+ },
+ "303": {
+  "title": "The saddest tango"
+ },
+ "309": {
+  "title": "Ramón 2.0 at ekoparty 2015"
+ },
+ "312": {
+  "title": "I was hardcoding like a champ"
+ },
+ "965": {
+  "title": "Building Ramón 2.0"
+ },
+ "318": {
+  "title": "Rhythm and instance"
+ },
+ "324": {
+  "title": "Clarín newspaper clipping about Nerdearla"
+ },
+ "1271": {
+  "title": "Infotechnology – The revenge of the nerds: from geeks to entrepreneurs",
+  "text": [
+   "After all the stories about heroes who stand out from the rest of us mortals and awkward characters who get the girl through personality rather than looks, the time of the nerds has come."
+  ]
+ },
+ "995": {
+  "title": "Page to request your Sudo -"
+ },
+ "1307": {
+  "title": "#CPAR1 – A plug from Maddog"
+ },
+ "600": {
+  "title": "Maddog invites you to AdminBirras"
+ },
+ "775": {
+  "title": "Kids' shirts"
+ },
+ "345": {
+  "title": "Docker hundred pesos"
+ },
+ "572": {
+  "title": "Article in InfoTechnology"
+ },
+ "612": {
+  "title": "When on-call pages you at AdminBirras"
+ },
+ "723": {
+  "title": "AdminBirras January 2017"
+ },
+ "355": {
+  "title": "Not liable, bro"
+ },
+ "720": {
+  "title": "Nerdearla planning meeting"
+ },
+ "358": {
+  "text": [
+   "Thanks OLX for hosting us!"
+  ]
+ },
+ "740": {
+  "title": "First email of the Mexico community"
+ },
+ "726": {
+  "title": "Interview for Polémica"
+ },
+ "755": {
+  "title": "Nerdearla 2017 ad"
+ },
+ "758": {
+  "title": "Meetarmy 2.2 April 2017",
+  "text": [
+   "Thanks Mercadolibre for hosting us!"
+  ]
+ },
+ "713": {
+  "title": "At FLISoL 2017 CABA",
+  "text": [
+   "We were at FLISoL 2017",
+   "Promoting Nerdearla",
+   "Even handing out flyers"
+  ]
+ },
+ "370": {
+  "title": "AdminBirras May 2017"
+ },
+ "373": {
+  "title": "Hi {FirstName}"
+ },
+ "1194": {
+  "title": "Infobae – Nerdear.la, an event for techies and technology fans",
+  "text": [
+   "The event, running June 22–24, is organized by the Argentine systems community. There will be workshops and talks by international speakers from companies like Facebook and Uber. It's free; you just need to sign up online."
+  ]
+ },
+ "376": {
+  "title": "Packing orders for Nerdearla 2017"
+ },
+ "1257": {
+  "title": "Infobae – Nerdear.la, the technology gathering for \"geeks\", has started",
+  "text": [
+   "A collaborative event aimed at systems specialists, developers and fans of the techie world. It runs from today through Saturday. Admission is free."
+  ]
+ },
+ "515": {
+  "title": "King Arthur's sword"
+ },
+ "1225": {
+  "title": "Clarín – Fourth edition of the \"nerdear.la\" convention: tech stars cause a frenzy in nerd paradise",
+  "text": [
+   "Over the three days of nerdear.la, more than a thousand geeks attended the free talks given by science and technology specialists in Palermo."
+  ]
+ },
+ "382": {
+  "title": "Meetarmy 2.3 July 2017",
+  "text": [
+   "Thanks Medallia for hosting us!"
+  ]
+ },
+ "1265": {
+  "title": "Infotechnology – Not just \"the IT folks\": who Argentina's SysAdmins are and what they do",
+  "text": [
+   "For years, the systems administrator was the epitome of the nerd: an elusive creature living behind giant server towers, amid the endless noise of fans and the stifling gloom of grey offices."
+  ]
+ },
+ "396": {
+  "title": "Turning 5",
+  "text": [
+   "sysarmy's 5th anniversary!"
+  ]
+ },
+ "1182": {
+  "text": [
+   "Word on the grapevine is there are issues with the fiber at Las Toninas. The international internet uplink is having its 'This is Fine' moment."
+  ]
+ },
+ "404": {
+  "title": "Ramón 3.0 and a booth at ekoparty 2017"
+ },
+ "407": {
+  "title": "Those days"
+ },
+ "412": {
+  "title": "Booth with Ramón 3.0 at the FullStack Conference"
+ },
+ "1082": {
+  "title": "SysAdmins wonder"
+ },
+ "1085": {
+  "title": "Job searches in full swing"
+ },
+ "1092": {
+  "title": "Technical interview – Backstage"
+ },
+ "421": {
+  "title": "Technical interview - Jon Maddog Hall"
+ },
+ "1102": {
+  "title": "Git workshop at Campus Party #2"
+ },
+ "1106": {
+  "title": "Ramón at GeekOutFest"
+ },
+ "1079": {
+  "title": "Stress and on-call"
+ },
+ "1076": {
+  "text": [
+   "Even back then we were worth more than Bitcoin."
+  ]
+ },
+ "504": {
+  "title": "Article in Malditos Nerds"
+ },
+ "1109": {
+  "title": "Booth at MediaParty's MediaFeria"
+ },
+ "1112": {
+  "title": "Booth at IBM Cloud&Data Day"
+ },
+ "1073": {
+  "title": "By the book",
+  "text": [
+   "A little-known segment within Polémica"
+  ]
+ },
+ "1115": {
+  "title": "hola mundo; notebooks",
+  "text": [
+   "Based on the DiG banner at Nerdearla 2018"
+  ]
+ },
+ "1128": {
+  "title": "Lightning talk at DevDay"
+ },
+ "430": {
+  "title": "2018 year-end party"
+ },
+ "1061": {
+  "title": "Off-the-record debate between Enrique Ernel and Juanma Cadrés"
+ },
+ "433": {
+  "title": "Meeting minutes written by a bot"
+ },
+ "441": {
+  "title": "Nine Queens"
+ },
+ "819": {
+  "title": "AdminBirras April 2019"
+ },
+ "580": {
+  "text": [
+   "Percona University event at AreaTres. Followed by beers, of course."
+  ]
+ },
+ "1131": {
+  "title": "The Internet"
+ },
+ "1018": {
+  "title": "Science and non-science: clearing up myths"
+ },
+ "822": {
+  "title": "\"It was DNS\" sticker"
+ },
+ "885": {
+  "title": "AdminBirras June 2019"
+ },
+ "445": {
+  "title": "Sweetness week"
+ },
+ "1021": {
+  "title": "Ticketing setup for AdminFest 2019"
+ },
+ "1027": {
+  "text": [
+   "Ironic consumption."
+  ]
+ },
+ "1031": {
+  "title": "Lightning talk at Linuxdev-br 🇧🇷"
+ },
+ "1046": {
+  "title": "Penguin autographed by Linus Torvalds",
+  "text": [
+   "A gift from Maddog."
+  ]
+ },
+ "1049": {
+  "title": "The Polémica bible"
+ },
+ "1034": {
+  "title": "Nerdearla 2019 - On the subway",
+  "text": [
+   "Alem station, line B."
+  ]
+ },
+ "1040": {
+  "title": "Pre-Nerdearla gathering",
+  "text": [
+   "Thanks Stensul!"
+  ]
+ },
+ "1052": {
+  "title": "Fixing in production"
+ },
+ "586": {
+  "title": "Tearing down Nerdearla 2019"
+ },
+ "1043": {
+  "title": "Farewell to Wendy 🇲🇽"
+ },
+ "541": {
+  "title": "Nerdearla 2019 - On the subway"
+ },
+ "1218": {
+  "title": "Clarín – Tech profiles: companies go looking for \"nerds\" and \"hackers\"",
+  "text": [
+   "IT talent is the hardest to find on the job market. Companies go to their meetups to win them over."
+  ]
+ },
+ "1185": {
+  "title": "Scrollarmy is born"
+ },
+ "508": {
+  "title": "Thanks for everything <3"
+ },
+ "1251": {
+  "title": "La Nación – In search of impossible talent: hunting rebellious IT candidates",
+  "text": [
+   "The fight for professionals turns fierce in a scenario where digital transformation is the norm; in an industry with full employment, high salaries and offers from abroad, they're resources everyone fights over, and companies get creative to attract a coveted segment"
+  ]
+ },
+ "860": {
+  "title": "AdminBirras Pergamino chapter, December 2019"
+ },
+ "583": {
+  "title": "Pre-pandemic AdminBirras 2020"
+ },
+ "1058": {
+  "title": "File a ticket at the end of the world"
+ },
+ "811": {
+  "title": "AdminBirras January 2020"
+ },
+ "863": {
+  "title": "AdminBirras Pergamino chapter, January 2020"
+ },
+ "1179": {
+  "title": "Infobae – How much a programmer earns in Argentina",
+  "text": [
+   "The latest study by Sysarmy, the Argentine systems community that brings together professionals in the field, analyzes salaries for the different roles in the IT sector."
+  ]
+ },
+ "1189": {
+  "text": [
+   "In science fiction, most quarantines happen in just a couple of scenes. They're portrayed as a short stretch of time in which nothing happens. In reality, though, they're slow-paced. A couple of years ago I had the chance to live in Antarctica, isolated from the rest of the world."
+  ]
+ },
+ "850": {
+  "title": "Polémica en /var S04E08 - DevOps special"
+ },
+ "462": {
+  "title": "AdminFest 2020 – A dozen thanks"
+ },
+ "1192": {
+  "title": "AdminFest 2020 on Polémica en /var"
+ },
+ "1268": {
+  "title": "Infotechnology – SysAdmin Day isn't cancelled because of COVID",
+  "text": [
+   "Since 1999, the last Friday of July has been SysAdmin Appreciation Day: a chance to recognize the importance of the professionals who devote their lives to making sure \"the system doesn't go down\". Sysarmy, the Argentine systems community, launched \"A dozen thanks\", an initiative based on a tradition found in most IT offices: if someone causes an incident that IT has to fix, the next day they have to \"pay them back\" with pastries."
+  ]
+ },
+ "1163": {
+  "title": "1000-tux bill"
+ },
+ "1203": {
+  "title": "Infobae – Programmers' Day: one of the most in-demand jobs on the market",
+  "text": [
+   "According to a survey, more than 50% of tech companies weren't impacted by COVID-19. Although there were layoffs and pay cuts, they didn't reach 4%. Why the day is celebrated and what salaries look like in the sector."
+  ]
+ },
+ "1209": {
+  "title": "Infobae – Canada goes hunting for talent in Argentina",
+  "text": [
+   "As it does periodically, the North American country is trying to attract workers for its tech industry. In Argentina's case, it allows combining study and work."
+  ]
+ },
+ "1198": {
+  "title": "Infobae – The Latin American tech gathering Nerdear.la kicks off its seventh edition",
+  "text": [
+   "The seventh edition of one of the most important tech events in Latin America, Nerdear.la, started this Tuesday, although this time the experience is fully online due to the coronavirus pandemic."
+  ]
+ },
+ "1274": {
+  "title": "Infotechnology – More than 20,000 people attended the online edition of nerdear.la, the most important IT event of the year",
+  "text": [
+   "For the first time, the nerd event par excellence reached all of Latin America in a fully online format because of the pandemic. It brought technical and science-outreach talks, workshops, and the collaborative, playful philosophy of the systems community, sysarmy, straight into every home, both for colleagues in the field and the general public."
+  ]
+ },
+ "1236": {
+  "title": "La Nación – Crisis-proof salaries: how much a programmer earns in Argentina today",
+  "text": [
+   "The IT, internet and telecommunications sector is consolidating as one of the best-paying in the country."
+  ]
+ },
+ "814": {
+  "title": "Raspberry Pi case"
+ },
+ "1262": {
+  "title": "Infotechnology – Tech salaries: this sector beat inflation in 2020 but lost to the dollar",
+  "text": [
+   "IT industry salaries stayed above inflation. But when you run the numbers in dollars, the picture is different. What to expect for 2021."
+  ]
+ },
+ "1248": {
+  "title": "La Nación – IT workers, far above the rest of private-sector salaries in Argentina",
+  "text": [
+   "On average, employees in the sector earn 110,000 pesos a month, according to an Openqube survey"
+  ]
+ },
+ "1259": {
+  "title": "Infotechnology – The only industry paying $110,000 salaries with raises above inflation: what they do",
+  "text": [
+   "Peso salaries in the IT industry beat inflation in 2020. But professionals in Argentina who get paid in dollars doubled their monthly income."
+  ]
+ },
+ "1206": {
+  "title": "Infobae – Why IT careers are becoming key to the future of work",
+  "text": [
+   "Employability, length of training, salary and growth prospects are among the main factors when choosing a new career path."
+  ]
+ },
+ "1126": {
+  "title": "Corear orchestra at Nerdearla 101"
+ },
+ "460": {
+  "title": "Name the container"
+ },
+ "467": {
+  "title": "Hello World on Spotify"
+ },
+ "1123": {
+  "title": "The \"Somos Nerds\" song"
+ },
+ "1166": {
+  "title": "Infotechnology – nerdear.la, sysarmy's IT event, is coming",
+  "text": [
+   "nerdear.la, one of the most important IT events in the ecosystem, will take place October 20–23.",
+   "The event is organized by sysarmy, the community that supports those who give support, since 2014."
+  ]
+ },
+ "1233": {
+  "title": "La Nación – Nerdear.la 2021: the nerdiest event of the year returns for its eighth edition",
+  "text": [
+   "The eighth edition of the Nerdear.la expo is coming, this time in a hybrid format: online for all of Latin America and in person for those who visit the \"outdoor broadcast unit\""
+  ]
+ },
+ "1283": {
+  "title": "Vint Cerf invites you to Nerdearla"
+ },
+ "1221": {
+  "title": "Clarín – The nerdear.la container touring the City of Buenos Aires"
+ },
+ "1228": {
+  "title": "Clarín – nerdear.la, the IT event that \"travels\" around the City in a mobile container, has started",
+  "text": [
+   "The eighth edition arrives in a hybrid format: online for all of Latin America, with a local in-person component."
+  ]
+ },
+ "1245": {
+  "title": "La Nación – Working without rest: the birth of Mozilla, the open-source web browser",
+  "text": [
+   "As part of the eighth edition of nerdear.la, engineers Tara Hernández and Jim Roskind, together with director David Winton, shared their experiences as portrayed in Code Rush, the documentary about the web pioneer's last years as an independent company in the late 90s"
+  ]
+ },
+ "1255": {
+  "title": "Forbes – In a \"containerd\" and breaking records: this was 'nerdear.la', the most important IT gathering of the year",
+  "text": [
+   "The free event \"by nerds, for nerds\" produced by sysarmy, the systems community, took the stage for the eighth time. The secret to drawing thousands of people from across Latin America."
+  ]
+ },
+ "1215": {
+  "title": "Clarín – Jon \"Maddog\" Hall: \"We should never build a computer that can't be unplugged\"",
+  "text": [
+   "His knowledge spans the beginnings of computing, but also a philosophy of life and a way of understanding computing knowledge as something collaborative. Talking to Maddog is like reading a history book of computing."
+  ]
+ },
+ "1212": {
+  "title": "Clarín – John Romero, creator of Doom, 28 years after its release: \"It's an infinite video game\"",
+  "text": [
+   "The designer looked back with Clarín on the legacy of the shooter that changed action games forever."
+  ]
+ },
+ "1177": {
+  "title": "Polémica en /var 2022 promo"
+ },
+ "1239": {
+  "title": "La Nación – What it's like to lead a tech company as a woman in a traditionally male-dominated environment",
+  "text": [
+   "30% of leadership positions in Latin America are held by women, according to the Women in Technology 2021 report."
+  ]
+ },
+ "1174": {
+  "title": "Infotechnology – The only sector with a real 20% salary increase in two months",
+  "text": [
+   "A Sysarmy report shows the median salary in the IT sector rose almost 20% since September."
+  ]
+ },
+ "866": {
+  "title": "AdminBirras Pergamino chapter, June 2022"
+ },
+ "1160": {
+  "title": "The July survey"
+ },
+ "1242": {
+  "title": "La Nación – This is Nerdearla 101, the event for people starting out in tech",
+  "text": [
+   "Today and tomorrow, both online and in person, 45 talks and 15 workshops will be offered free of charge for people who want to get into the tech industry; it's aimed at students and junior professionals."
+  ]
+ },
+ "1277": {
+  "text": [
+   "And one day we had a little booth again to tell people what we do and invite them to @nerdearla. Thanks #MediaParty <3"
+  ]
+ },
+ "1286": {
+  "title": "La Nación – On Programmers' Day, the Sysarmy community celebrates 10 years on call by giving away coffee",
+  "text": [
+   "It came together in 2012 \"with the goal of creating a sense of belonging for people who work in systems, agnostic to the technologies they use\", recalls Ariel Jolo, one of Sysarmy's creators: the community that brings together people who work in systems and that also organizes Nerdearla, one of the largest events in Latin America, with more than 200 speakers (admission is free; this year it runs October 19–22)."
+  ]
+ },
+ "1298": {
+  "title": "P&M 🇨🇴 – Podcast: the current state of the tech sector in Latin America with Ariel Jolo - Ep. 72",
+  "text": [
+   "On the P&M podcast we dig into what's new with the tech event Nerdearla, as well as job demand in the sector, what companies are looking for today, where there are more or fewer IT professionals, and more."
+  ]
+ },
+ "1301": {
+  "title": "DC UBA – New challenges for the software industry after the pandemic",
+  "text": [
+   "The COVID-19 crisis redefined, in some ways, the practices of organizations involved in software development. In this context, companies were forced to speed up their digital transformation and make their work culture more flexible so employees could work remotely. At the same time, unmet demand for talent, the need to deal with professionals leaving, and the globalization of software work pushed companies to become more resilient and adapt to the new context. This article looks at some of the challenges IT services in Argentina will face going forward."
+  ]
+ },
+ "1305": {
+  "title": "#CPAR1 – Q&A with Maddog"
+ },
+ "1169": {
+  "title": "Infotechnology – Tech salaries in Argentina: how much programmers earn and what they study",
+  "text": [
+   "Today more than 120,000 people work in the tech sector in Argentina, and it ranks as one of the best-paying industries in the country."
+  ]
+ }
+}
