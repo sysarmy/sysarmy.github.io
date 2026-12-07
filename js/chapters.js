@@ -110,21 +110,17 @@
         return c.country || '';
     }
 
-    // order: Argentina first (origin), then alphabetical by displayed country;
-    // inside a country the sysarmy main chapter first, then alphabetical by name.
-    function sortChapters(chapters) {
-        return chapters.slice().sort((a, b) => {
-            const ca = countryDisplay(a), cb = countryDisplay(b);
-            const aArg = norm(ca) === 'argentina' ? 0 : 1;
-            const bArg = norm(cb) === 'argentina' ? 0 : 1;
-            if (aArg !== bArg) return aArg - bArg;
-            const cc = ca.localeCompare(cb, LANG === 'en' ? 'en' : 'es');
-            if (cc) return cc;
-            const aMain = a.slug === 'sysarmy' ? 0 : 1;
-            const bMain = b.slug === 'sysarmy' ? 0 : 1;
-            if (aMain !== bMain) return aMain - bMain;
-            return String(a.name || a.slug || '').localeCompare(String(b.name || b.slug || ''), 'es');
-        });
+    // The API order is intentional: cards keep it as-is. The index groups by
+    // country, with countries in order of first appearance in the API and
+    // chapters inside each country in API order.
+    function groupByCountry(chapters) {
+        const groups = new Map();
+        for (const c of chapters) {
+            const country = countryDisplay(c) || '?';
+            if (!groups.has(country)) groups.set(country, []);
+            groups.get(country).push(c);
+        }
+        return groups;
     }
 
     function indexRow(c) {
@@ -139,25 +135,19 @@
     }
 
     function render(chapters) {
-        const sorted = sortChapters(chapters);
         // index window: grouped by country, dir header rows + link rows
         if (index) {
             index.textContent = '';
             const rows = [el('span', 'ls-total', 'total ' + chapters.length)];
-            let lastCountry = null;
-            for (const c of sorted) {
-                const country = countryDisplay(c) || '?';
-                if (country !== lastCountry) {
-                    lastCountry = country;
-                    rows.push(el('div', 'ch-country', 'drwxr-xr-x  ' + country + '/'));
-                }
-                rows.push(indexRow(c));
+            for (const [country, list] of groupByCountry(chapters)) {
+                rows.push(el('div', 'ch-country', 'drwxr-xr-x  ' + country + '/'));
+                for (const c of list) rows.push(indexRow(c));
             }
             if (RM) for (const r of rows) index.append(r);
             else rows.forEach((r, i) => setTimeout(() => index.append(r), 30 * (i + 1)));
         }
 
-        const cards = sorted.map(chapterCard);
+        const cards = chapters.map(chapterCard);
         grid.replaceChildren(...cards);
 
         const countries = new Set(chapters.map((c) => countryDisplay(c)).filter(Boolean));
