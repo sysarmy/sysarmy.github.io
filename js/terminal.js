@@ -208,14 +208,18 @@
             sysNoSub: (s) => `sysarmy: '${s}' no es un subcomando. Probá \`sysarmy --help\`.`,
             // units
             units: {
-                'adminbirras.service': { desc: 'meetup el primer jueves de cada mes', sub: 'birreando' },
-                'encuesta-sueldos.service': { desc: 'la encuesta de sueldos IT más grande de Argentina', sub: 'running' },
+                'adminfest.service': { desc: 'la fiesta del día del sysadmin', sub: 'festejando' },
+                'timeline.service': { desc: 'diez años de historia de la comunidad', sub: 'recordando' },
                 'no-hay-backup.service': { desc: 'podcast mensual', sub: 'grabando' },
                 'blog.service': { desc: 'novedades y artículos', sub: 'running' },
-                'tienda.service': { desc: 'merch oficial', sub: 'vendiendo' },
-                'chapters.service': { desc: 'nodos locales en varios países', sub: 'expandiendo' },
+                'encuesta-sueldos.service': { desc: 'la encuesta de sueldos IT más grande de Argentina', sub: 'running' },
+                'rotito.service': { desc: '¿está roto o soy yo?', sub: 'monitoreando' },
                 'jobs.service': { desc: 'ofertas laborales', sub: 'contratando' },
-                'rotito.service': { desc: '¿está roto o soy yo?', sub: 'monitoreando' }
+                'petops.service': { desc: 'el juego de mantener vivo a un server', sub: 'sobreviviendo' },
+                'bofhle.service': { desc: 'como el wordle, pero con comandos de linux', sub: 'adivinando' },
+                'adminbirras.service': { desc: 'meetup el primer jueves de cada mes', sub: 'birreando' },
+                'tienda.service': { desc: 'merch oficial', sub: 'vendiendo' },
+                'chapters.service': { desc: 'nodos locales en varios países', sub: 'expandiendo' }
             },
             target: 'comunidad',
             restartSec: 'una birra',
@@ -255,6 +259,9 @@
             gitMsg: 'En la rama main. Nada para commitear: la comunidad se mantiene sola.',
             timelineLine: 'más de diez años de comunidad, commit por commit.',
             rotitoLine: 'Todorotómetro: el estado de clouds, ISPs, ARCA y servicios que usamos todos los días. ¿Está roto o soy yo?',
+            adminfestLine: 'AdminFest: la fiesta que hacemos todos los años para el día del sysadmin, el último viernes de julio.',
+            petopsLine: 'PetOps: un tamagotchi, pero es un server. Mantenelo vivo.',
+            bofhleLine: 'BOFHle: el wordle de los sysadmins. Adiviná el comando de linux.',
             timelinePage: '/timeline/',
             gitMore: (n) => `… ${n} más`,
             gitFail: 'fatal: no se pudo leer el log',
@@ -460,14 +467,18 @@
             sysSubsLabel: 'subcommands: ',
             sysNoSub: (s) => `sysarmy: '${s}' is not a subcommand. Try \`sysarmy --help\`.`,
             units: {
-                'adminbirras.service': { desc: 'meetup the first thursday of every month', sub: 'drinking' },
-                'encuesta-sueldos.service': { desc: 'the biggest IT salary survey in Argentina', sub: 'running' },
+                'adminfest.service': { desc: 'the sysadmin day party', sub: 'partying' },
+                'timeline.service': { desc: 'ten years of community history', sub: 'remembering' },
                 'no-hay-backup.service': { desc: 'monthly podcast', sub: 'recording' },
                 'blog.service': { desc: 'news and articles', sub: 'running' },
-                'tienda.service': { desc: 'official merch', sub: 'selling' },
-                'chapters.service': { desc: 'local nodes in several countries', sub: 'expanding' },
+                'encuesta-sueldos.service': { desc: 'the biggest IT salary survey in Argentina', sub: 'running' },
+                'rotito.service': { desc: 'is it broken or is it me?', sub: 'monitoring' },
                 'jobs.service': { desc: 'job offers', sub: 'hiring' },
-                'rotito.service': { desc: 'is it broken or is it me?', sub: 'monitoring' }
+                'petops.service': { desc: 'the game of keeping a server alive', sub: 'surviving' },
+                'bofhle.service': { desc: 'like wordle, but with linux commands', sub: 'guessing' },
+                'adminbirras.service': { desc: 'meetup the first thursday of every month', sub: 'drinking' },
+                'tienda.service': { desc: 'official merch', sub: 'selling' },
+                'chapters.service': { desc: 'local nodes in several countries', sub: 'expanding' }
             },
             target: 'community',
             restartSec: 'one beer',
@@ -507,6 +518,9 @@
             gitMsg: 'On branch main. Nothing to commit: the community maintains itself.',
             timelineLine: 'more than ten years of community, commit by commit.',
             rotitoLine: 'Todorotómetro: status of the clouds, ISPs and services we use every day. Is it broken or is it me?',
+            adminfestLine: 'AdminFest: the party we throw every year for SysAdmin Day, the last Friday of July.',
+            petopsLine: 'PetOps: a tamagotchi, but it is a server. Keep it alive.',
+            bofhleLine: 'BOFHle: wordle for sysadmins. Guess the linux command.',
             timelinePage: '/en/timeline/',
             gitMore: (n) => `… ${n} more`,
             gitFail: 'fatal: could not read the log',
@@ -720,14 +734,18 @@
     const UNITS = {};
     {
         const meta = {
-            'adminbirras.service': { doc: 'https://sysar.my/birras', exec: '/usr/bin/birras --primer-jueves' },
-            'encuesta-sueldos.service': { doc: 'https://openqube.io/sueldos', exec: '/usr/bin/encuesta --respuestas=6k+' },
+            'adminfest.service': { doc: 'https://adminfest.com/', exec: '/usr/bin/adminfest --ultimo-viernes-de-julio' },
+            'timeline.service': { doc: 'https://sysarmy.com/timeline/', exec: '/usr/bin/git log --reverse' },
             'no-hay-backup.service': { doc: 'https://youtube.com/sysarmyar', exec: '/usr/bin/podcast --grabando' },
             'blog.service': { doc: 'https://sysarmy.com/blog/', exec: '/usr/bin/blog --posts' },
-            'tienda.service': { doc: 'https://tienda.sysarmy.com/', exec: '/usr/bin/tienda --swag' },
-            'chapters.service': { doc: 'https://sysarmy.com/chapters', exec: '/usr/bin/chapters --nodos' },
+            'encuesta-sueldos.service': { doc: 'https://openqube.io/sueldos', exec: '/usr/bin/encuesta --respuestas=6k+' },
+            'rotito.service': { doc: 'https://rotito.sysarmy.com/', exec: '/usr/bin/rotito --todorotometro' },
             'jobs.service': { doc: 'https://www.linkedin.com/groups/4736196', exec: '/usr/bin/jobs --ofertas' },
-            'rotito.service': { doc: 'https://rotito.sysarmy.com/', exec: '/usr/bin/rotito --todorotometro' }
+            'petops.service': { doc: 'https://sysarmy.com/petops/', exec: '/usr/bin/petops --no-dejes-que-se-muera' },
+            'bofhle.service': { doc: 'https://sysarmy.com/bofhle/', exec: '/usr/bin/bofhle --seis-intentos' },
+            'adminbirras.service': { doc: 'https://sysar.my/birras', exec: '/usr/bin/birras --primer-jueves' },
+            'tienda.service': { doc: 'https://tienda.sysarmy.com/', exec: '/usr/bin/tienda --swag' },
+            'chapters.service': { doc: 'https://sysarmy.com/chapters', exec: '/usr/bin/chapters --nodos' }
         };
         for (const [name, m] of Object.entries(meta)) {
             UNITS[name] = Object.assign({}, S.units[name], m);
@@ -1483,6 +1501,18 @@
         },
         meetup() { linkOut('meetup', 'https://www.meetup.com/sysarmy'); },
         jobs() { linkOut('jobs', 'https://www.linkedin.com/groups/4736196'); },
+        petops() {
+            line(S.petopsLine, 't-wrap');
+            linkOut('petops', '/petops/');
+        },
+        bofhle() {
+            line(S.bofhleLine, 't-wrap');
+            linkOut('bofhle', '/bofhle/');
+        },
+        adminfest() {
+            line(S.adminfestLine, 't-wrap');
+            linkOut('adminfest', 'https://adminfest.com/');
+        },
         rotito() {
             line(S.rotitoLine, 't-wrap');
             linkOut('rotito', 'https://rotito.sysarmy.com/');
@@ -1522,6 +1552,9 @@
         'meetup': 'sysarmy meetup',
         'jobs': 'sysarmy jobs',
         'rotito': 'sysarmy rotito',
+        'adminfest': 'sysarmy adminfest',
+        'petops': 'sysarmy petops',
+        'bofhle': 'sysarmy bofhle',
         'social': 'sysarmy social',
         'nerdearla': 'sysarmy nerdearla',
         'contacto': 'sysarmy contacto',
@@ -1643,9 +1676,12 @@
             run(args) {
                 const sub = args[0];
                 if (sub === 'list-units' || !sub) {
-                    line('UNIT                       LOAD   ACTIVE SUB         DESCRIPTION', 't-dim');
-                    for (const [name, u] of Object.entries(UNITS)) {
-                        line(`${name.padEnd(27)}loaded ${'active'.padEnd(7)}${u.sub.padEnd(13)}${u.desc}`);
+                    const entries = Object.entries(UNITS);
+                    const nameW = Math.max(4, ...entries.map(([n]) => n.length)) + 2;
+                    const subW = Math.max(3, ...entries.map(([, u]) => u.sub.length)) + 2;
+                    line(`${'UNIT'.padEnd(nameW)}LOAD   ${'ACTIVE'.padEnd(7)}${'SUB'.padEnd(subW)}DESCRIPTION`, 't-dim');
+                    for (const [name, u] of entries) {
+                        line(`${name.padEnd(nameW)}loaded ${'active'.padEnd(7)}${u.sub.padEnd(subW)}${u.desc}`);
                     }
                     blank();
                     line(`${Object.keys(UNITS).length} loaded units listed.`, 't-dim');
