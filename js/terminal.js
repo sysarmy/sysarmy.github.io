@@ -260,6 +260,19 @@
             timelineLine: 'más de diez años de comunidad, commit por commit.',
             rotitoLine: 'Todorotómetro: el estado de clouds, ISPs, ARCA y servicios que usamos todos los días. ¿Está roto o soy yo?',
             adminfestLine: 'AdminFest: la fiesta que hacemos todos los años para el día del sysadmin, el último viernes de julio.',
+            cocTitle: 'CÓDIGO DE CONDUCTA (resumen)',
+            cocLines: [
+                "Diálogo amigable y respetuoso, siempre.",
+                "Respetamos la diversidad en todas sus formas.",
+                "Nada de discriminar, excluir ni acosar.",
+                "Quien se enoja pierde: contá hasta 1024.",
+                "Somos profesionales: nada de insultos, hackeos ni floods, online ni AFK.",
+                "Nadie tiene la obligación de dar soporte. Y no a las 3 AM.",
+                "No preguntes si podés colaborar, preguntá cómo.",
+                "¿Viste algo que no respeta esto? root@sysarmy.com",
+            ],
+            cocFull: 'versión completa',
+            cocPage: '/coc/',
             petopsLine: 'PetOps: un tamagotchi, pero es un server. Mantenelo vivo.',
             bofhleLine: 'BOFHle: el wordle de los sysadmins. Adiviná el comando de linux.',
             timelinePage: '/timeline/',
@@ -519,6 +532,19 @@
             timelineLine: 'more than ten years of community, commit by commit.',
             rotitoLine: 'Todorotómetro: status of the clouds, ISPs and services we use every day. Is it broken or is it me?',
             adminfestLine: 'AdminFest: the party we throw every year for SysAdmin Day, the last Friday of July.',
+            cocTitle: 'CODE OF CONDUCT (summary)',
+            cocLines: [
+                "Friendly, respectful dialogue, always.",
+                "We respect diversity in all its forms.",
+                "No discrimination, exclusion or harassment.",
+                "Whoever gets angry loses: count to 1024.",
+                "We're professionals: no insults, hacks or floods, online or AFK.",
+                "Nobody is obliged to give support. And not at 3 AM.",
+                "Don't ask whether you can help, ask how.",
+                "Saw something that breaks this? root@sysarmy.com",
+            ],
+            cocFull: 'full version',
+            cocPage: '/en/coc/',
             petopsLine: 'PetOps: a tamagotchi, but it is a server. Keep it alive.',
             bofhleLine: 'BOFHle: wordle for sysadmins. Guess the linux command.',
             timelinePage: '/en/timeline/',
@@ -793,6 +819,7 @@
     const syslog = S.syslog;
 
     const motdTxt = [S.motd];
+    const cocTxt = [S.cocTitle, '', ...S.cocLines.map((l, i) => ({ wrap: `${i + 1}. ${l}` })), '', { link: [S.cocFull, S.cocPage] }];
 
     const tiendaReadme = S.tiendaReadme;
 
@@ -827,6 +854,7 @@
         }, { mtime: BOOT_DATE }),
         'etc': D({
             'motd': F(motdTxt, { mtime: new Date(2019, 2, 14) }),
+            'coc': F(cocTxt, { mtime: new Date(2015, 0, 21) }),
             'hostname': F(['sysarmy'], { mtime: BOOT_DATE }),
             'passwd': F(passwdTxt, { mtime: new Date(2021, 5, 9) }),
             'sudoers': F(['root ALL=(ALL:ALL) ALL'], {
@@ -1524,6 +1552,7 @@
         },
         social() { for (const [l, u] of S.socials) linkOut(l, u); },
         nerdearla() { nerdearla(); },
+        coc() { for (const it of cocTxt) emitItem(it); },
         about() {
             for (const l of ABOUT) line(l, 't-wrap');
             line(S.aboutMore, 't-dim t-wrap');
@@ -1564,6 +1593,7 @@
         'nerdearla': 'sysarmy nerdearla',
         'contacto': 'sysarmy contacto',
         'about': 'sysarmy about',
+        'coc': 'sysarmy coc',
         'contact': 'sysarmy contacto',
         'dir': 'ls',
         'll': 'ls -l'

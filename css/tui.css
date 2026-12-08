@@ -1430,3 +1430,19 @@ a.card-link { white-space: nowrap; }
 @media (max-width: 700px) {
   .tl-lb-nav { display: none; }
 }
+
+/* ---------- Doc pages (coc, etc.) ---------- */
+
+.doc > * { max-width: 72ch; }
+.doc p { margin-top: .7em; }
+.doc > p:first-of-type { margin-top: 0; }
+.doc ul { list-style: none; margin-top: .7em; }
+.doc ul li { margin: .5em 0; padding-left: 1.3em; position: relative; }
+.doc ul li::before { content: '-'; position: absolute; left: .3em; color: var(--muted); }
+.doc-h { font-size: 1rem; font-weight: 700; }
+.doc-dl { margin-top: .7em; }
+.doc-dl dt { margin-top: .9em; }
+.doc-dl dd { margin: .25em 0 0 1.3em; color: var(--muted); }
+.doc-sub { color: var(--muted); margin-top: 1.4em !important; }
+.doc-note { color: var(--muted); font-size: .85rem; margin-top: 2em !important; }
+.doc-version { color: var(--muted); font-size: .8rem; margin-top: .5em !important; }
