@@ -35,8 +35,6 @@ const STRINGS = {
         heroPhotoAlt: 'Foto de una adminbirras: ',
         sheetPhotoAlt: 'Foto de adminbirras',
         nerdPhotoAlt: 'Foto de Nerdearla',
-        promoCloseLabel: 'cerrar aviso',
-        promoSueldos: 'Encuesta de sueldos',
         chaptersTotal: (n) => `total ${n}`,
         chaptersMore: (n) => `… y ${n} más →`,
         chaptersCount: (n, m) => `${n} chapters en ${m} países`,
@@ -59,8 +57,6 @@ const STRINGS = {
         heroPhotoAlt: 'AdminBirras photo: ',
         sheetPhotoAlt: 'AdminBirras photo',
         nerdPhotoAlt: 'Nerdearla photo',
-        promoCloseLabel: 'dismiss notice',
-        promoSueldos: 'Salary survey',
         chaptersTotal: (n) => `total ${n}`,
         chaptersMore: (n) => `… and ${n} more →`,
         chaptersCount: (n, m) => `${n} chapters in ${m} countries`,
@@ -524,71 +520,6 @@ function setupScrollSpy() {
     for (const sec of sections) io.observe(sec);
 }
 
-function floatingPromos() {
-    return [
-        { png: 'server-adminbirras.png', href: 'https://sysar.my/birras', label: '#AdminBirras' },
-        { png: 'server-sueldos.png', href: 'https://openqube.io/sueldos', label: S.promoSueldos },
-        { png: 'server-adminfest.png', href: 'https://adminfest.com', label: 'AdminFest' },
-    ];
-}
-
-function setupFloatingPromo() {
-    if (!document.getElementById('hero-window')) return;
-    if (!window.matchMedia('(min-width: 1024px) and (pointer: fine)').matches) return;
-    if (sessionStorage.getItem('promo-dismissed')) return;
-    const FLOATING_PROMOS = floatingPromos();
-    if (!FLOATING_PROMOS.length) return;
-
-    const pick = FLOATING_PROMOS[Math.floor(Math.random() * FLOATING_PROMOS.length)];
-
-    const promo = document.createElement('div');
-    promo.className = 'promo';
-    promo.id = 'floating-promo';
-
-    const bar = document.createElement('div');
-    bar.className = 'promo-bar';
-    const title = document.createElement('span');
-    title.textContent = 'notify';
-    const close = document.createElement('button');
-    close.className = 'promo-close';
-    close.type = 'button';
-    close.textContent = '[x]';
-    close.setAttribute('aria-label', S.promoCloseLabel);
-    close.addEventListener('click', () => {
-        sessionStorage.setItem('promo-dismissed', '1');
-        promo.classList.add('hidden');
-    });
-    bar.append(title, close);
-
-    const link = document.createElement('a');
-    link.className = 'promo-body';
-    link.href = pick.href;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    const img = document.createElement('img');
-    img.src = '/images/' + pick.png;
-    img.alt = pick.label;
-    link.append(img);
-
-    promo.append(bar, link);
-    document.body.append(promo);
-
-    const blockers = ['hero-window', 'birras', 'discord', 'chapters', 'tienda', 'shell', 'nerdearla', 'join']
-        .map((id) => document.getElementById(id))
-        .filter(Boolean);
-    if (blockers.length && 'IntersectionObserver' in window) {
-        const visible = new Set();
-        const io = new IntersectionObserver((entries) => {
-            for (const e of entries) {
-                if (e.isIntersecting) visible.add(e.target.id);
-                else visible.delete(e.target.id);
-            }
-            promo.classList.toggle('hidden', visible.size > 0);
-        }, { threshold: 0.15 });
-        for (const el of blockers) io.observe(el);
-    }
-}
-
 // ---------- chapters band ----------
 
 const CHAPTER_BAND_LINK_FIELDS = [
@@ -724,7 +655,6 @@ document.addEventListener('DOMContentLoaded', () => {
     setupScrollSpy();
     setupChaptersBand();
     setupDiscordExplorer();
-    setupFloatingPromo();
 
     const year = document.getElementById('current-year');
     if (year) year.textContent = new Date().getFullYear();

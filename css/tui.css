@@ -957,39 +957,6 @@ footer .foot-links a { color: var(--fg); }
 footer .foot-links a:hover, footer .foot-links a:focus-visible { background: var(--fg); color: var(--bg); }
 footer .sep { color: var(--line-strong); padding: 0 .3em; }
 
-/* ---------- Floating promo ---------- */
-
-.promo {
-  position: fixed;
-  right: 1em;
-  bottom: 1em;
-  z-index: 25;
-  width: 220px;
-  background: var(--bg);
-  border: 1px solid var(--line-strong);
-  font-size: .85rem;
-}
-.promo-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: .15em .6em;
-  border-bottom: 1px solid var(--line-strong);
-  color: var(--muted);
-}
-.promo-close {
-  background: none;
-  border: 0;
-  color: var(--fg);
-  font: inherit;
-  cursor: pointer;
-  padding: 0 .3em;
-}
-.promo-close:hover { background: var(--fg); color: var(--bg); }
-.promo-body { display: block; padding: .5em; }
-.promo-body img { width: 100%; }
-.promo.hidden { display: none; }
-
 /* ---------- Blink / reduced motion ---------- */
 
 @keyframes blink {
