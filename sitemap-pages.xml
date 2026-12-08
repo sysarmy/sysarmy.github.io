@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sysarmy.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/chapters/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/chapters/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/chapters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/chapters/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/en/chapters/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/chapters/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/chapters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/chapters/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/timeline/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/timeline/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/en/timeline/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/timeline/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/coc/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/coc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/coc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/coc/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/en/coc/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/coc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/en/coc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/coc/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/privacidad/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sysarmy.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sysarmy.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sysarmy.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/petops/</loc>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://sysarmy.com/bofhle/</loc>
+    <priority>0.4</priority>
+  </url>
+</urlset>
