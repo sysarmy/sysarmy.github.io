@@ -20,7 +20,7 @@
   <meta name="color-scheme" content="dark">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <link rel="stylesheet" type="text/css" href="/css/tui.css?v=51" />
+  <link rel="stylesheet" type="text/css" href="/css/tui.css?v=54" />
   <link rel="canonical" href="https://sysarmy.com/">
   <link rel="alternate" hreflang="es" href="https://sysarmy.com/">
   <link rel="alternate" hreflang="en" href="https://sysarmy.com/en/">
@@ -69,22 +69,12 @@
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <a id="adminfest-banner" class="adminfest-banner" href="https://adminfest.com" target="_blank"
-    rel="noopener noreferrer" style="display: none;">
-    <span class="adminfest-banner-prompt">~$</span>
-    <span class="adminfest-banner-text">
-      AdminFest &mdash; Día del SysAdmin: <strong id="adminfest-date"></strong>
-      <span class="adminfest-banner-sep">&middot;</span>
-      nos vemos en <span class="adminfest-banner-url">adminfest.com</span>
-    </span>
-    <span class="adminfest-banner-cursor" aria-hidden="true">▋</span>
-  </a>
-
   <header class="statusbar">
     <nav aria-label="Principal">
       <span class="sb-brand">[sysarmy]</span>
       <ul class="sb-windows">
         <li><a href="#inicio" data-name="0:inicio" class="current" aria-current="true">0<span class="w-t">:inicio</span></a></li>
+        <li><a href="#adminfest" data-name="!:adminfest">!<span class="w-t">:adminfest</span></a></li>
         <li><a href="#birras" data-name="1:birras">1<span class="w-t">:birras</span></a></li>
         <li><a href="#discord" data-name="2:discord">2<span class="w-t">:discord</span></a></li>
         <li><a href="#chapters" data-name="3:chapters">3<span class="w-t">:chapters</span></a></li>
@@ -147,6 +137,36 @@
           <p class="sr-only">Comunidad desde 2012. Más de 10.000 miembros en Discord y más de
             6.000 respuestas por edición en la encuesta de sueldos.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="block af" id="adminfest" aria-labelledby="af-title">
+      <div class="af-alert" aria-hidden="true"><span id="af-alert-text">$ systemctl start adminfest.service</span><span
+          class="af-alert-cursor">▋</span></div>
+      <div class="sec-bar af-bar" aria-hidden="true"><span class="sec-idx"> !! </span><span
+          class="sec-name">adminfest</span><span class="sec-rule"></span><span
+          class="sec-cmd">systemctl status adminfest</span></div>
+      <div class="block-inner">
+        <div class="band-grid">
+          <div>
+            <img class="af-logo" src="/images/adminfest/adminfest.webp" alt="AdminFest" width="90" height="71">
+            <h2 id="af-title" class="af-title">AdminFest <span id="af-version">v18.0</span></h2>
+            <p class="af-date" id="af-date">viernes 30 de julio · 19:00</p>
+            <p class="af-copy">La fiesta del Día del SysAdmin: nació en Buenos Aires en
+              2009 y se celebra todos los años el último viernes de julio. Abierta a
+              sysadmins, devs y a cualquiera que quiera brindar con sus sysadmins
+              favoritos por los tickets cerrados, las guardias sobrevividas y la
+              satisfacción de un trabajo bien realizado.</p>
+            <p class="af-uptime" id="af-uptime">+18 años de uptime</p>
+            <a class="af-cta" href="https://adminfest.com/" target="_blank"
+              rel="noopener noreferrer">[ adminfest.com ↗ ]</a>
+          </div>
+          <div class="window af-win">
+            <span class="window-title">┤ uptime hasta la próxima ├</span>
+            <p class="af-count" id="af-count">T-minus --- días --:--:--</p>
+          </div>
+        </div>
+        <div class="af-photos hidden" id="af-photos" aria-label="fotos de adminfest"></div>
       </div>
     </section>
 
@@ -467,8 +487,8 @@
     </p>
   </footer>
 
-  <script src="/js/site.js?v=51"></script>
-  <script src="/js/terminal.js?v=51"></script>
+  <script src="/js/site.js?v=52"></script>
+  <script src="/js/terminal.js?v=52"></script>
 </body>
 
 </html>

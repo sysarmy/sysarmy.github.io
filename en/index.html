@@ -20,7 +20,7 @@
   <meta name="color-scheme" content="dark">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/images/logo.png">
-  <link rel="stylesheet" type="text/css" href="/css/tui.css?v=51" />
+  <link rel="stylesheet" type="text/css" href="/css/tui.css?v=54" />
   <link rel="canonical" href="https://sysarmy.com/en/">
   <link rel="alternate" hreflang="es" href="https://sysarmy.com/">
   <link rel="alternate" hreflang="en" href="https://sysarmy.com/en/">
@@ -69,22 +69,12 @@
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <a id="adminfest-banner" class="adminfest-banner" href="https://adminfest.com" target="_blank"
-    rel="noopener noreferrer" style="display: none;">
-    <span class="adminfest-banner-prompt">~$</span>
-    <span class="adminfest-banner-text">
-      AdminFest &mdash; SysAdmin Day: <strong id="adminfest-date"></strong>
-      <span class="adminfest-banner-sep">&middot;</span>
-      see you at <span class="adminfest-banner-url">adminfest.com</span>
-    </span>
-    <span class="adminfest-banner-cursor" aria-hidden="true">▋</span>
-  </a>
-
   <header class="statusbar">
     <nav aria-label="Main">
       <span class="sb-brand">[sysarmy]</span>
       <ul class="sb-windows">
         <li><a href="#inicio" data-name="0:home" class="current" aria-current="true">0<span class="w-t">:home</span></a></li>
+        <li><a href="#adminfest" data-name="!:adminfest">!<span class="w-t">:adminfest</span></a></li>
         <li><a href="#birras" data-name="1:birras">1<span class="w-t">:birras</span></a></li>
         <li><a href="#discord" data-name="2:discord">2<span class="w-t">:discord</span></a></li>
         <li><a href="#chapters" data-name="3:chapters">3<span class="w-t">:chapters</span></a></li>
@@ -147,6 +137,36 @@
           <p class="sr-only">Community since 2012. Over 10,000 members on Discord and over
             6,000 responses per edition in the salary survey.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="block af" id="adminfest" aria-labelledby="af-title">
+      <div class="af-alert" aria-hidden="true"><span id="af-alert-text">$ systemctl start adminfest.service</span><span
+          class="af-alert-cursor">▋</span></div>
+      <div class="sec-bar af-bar" aria-hidden="true"><span class="sec-idx"> !! </span><span
+          class="sec-name">adminfest</span><span class="sec-rule"></span><span
+          class="sec-cmd">systemctl status adminfest</span></div>
+      <div class="block-inner">
+        <div class="band-grid">
+          <div>
+            <img class="af-logo" src="/images/adminfest/adminfest.webp" alt="AdminFest" width="90" height="71">
+            <h2 id="af-title" class="af-title">AdminFest <span id="af-version">v18.0</span></h2>
+            <p class="af-date" id="af-date">Friday, July 30 · 7:00 PM</p>
+            <p class="af-copy">The SysAdmin Day party: born in Buenos Aires in 2009,
+              held every year on the last Friday of July. Open to sysadmins, devs
+              and anyone who wants to toast with their favorite sysadmins for the
+              closed tickets, the survived on-calls and the satisfaction of a job
+              well done.</p>
+            <p class="af-uptime" id="af-uptime">+18 years of uptime</p>
+            <a class="af-cta" href="https://adminfest.com/" target="_blank"
+              rel="noopener noreferrer">[ adminfest.com ↗ ]</a>
+          </div>
+          <div class="window af-win">
+            <span class="window-title">┤ uptime until the next one ├</span>
+            <p class="af-count" id="af-count">T-minus --- days --:--:--</p>
+          </div>
+        </div>
+        <div class="af-photos hidden" id="af-photos" aria-label="adminfest photos"></div>
       </div>
     </section>
 
@@ -467,8 +487,8 @@
     </p>
   </footer>
 
-  <script src="/js/site.js?v=51"></script>
-  <script src="/js/terminal.js?v=51"></script>
+  <script src="/js/site.js?v=52"></script>
+  <script src="/js/terminal.js?v=52"></script>
 </body>
 
 </html>

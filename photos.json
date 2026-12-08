@@ -3,6 +3,7 @@
 {% assign exts = "jpg,jpeg,png,webp,gif,avif" | split: "," %}
 {% assign birras = "" | split: "" %}
 {% assign nerdearla = "" | split: "" %}
+{% assign adminfest = "" | split: "" %}
 {% for f in site.static_files %}
   {% assign ext = f.extname | remove: "." | downcase %}
   {% if exts contains ext %}
@@ -10,7 +11,9 @@
       {% assign birras = birras | push: f.path %}
     {% elsif f.path contains "/images/photos/nerdearla/" %}
       {% assign nerdearla = nerdearla | push: f.path %}
+    {% elsif f.path contains "/images/photos/adminfest/" %}
+      {% assign adminfest = adminfest | push: f.path %}
     {% endif %}
   {% endif %}
 {% endfor %}
-{"birras": {{ birras | sort | jsonify }}, "nerdearla": {{ nerdearla | sort | jsonify }}}
+{"birras": {{ birras | sort | jsonify }}, "nerdearla": {{ nerdearla | sort | jsonify }}, "adminfest": {{ adminfest | sort | jsonify }}}

@@ -41,6 +41,11 @@ const STRINGS = {
         chaptersFail: 'no pudimos listar ~/chapters — ',
         chaptersFailLink: 'ver /chapters',
         chaptersPage: '/chapters',
+        afUptime: (n) => `+${n} años de uptime`,
+        afToday: '¡Hoy es AdminFest!',
+        afAfter: (v) => `Gracias por venir. Nos vemos en la v${v}.0`,
+        afDays: 'días',
+        afPhotoAlt: 'Foto de AdminFest',
         photosWarn: 'photos.json no disponible (¿falta el build de Jekyll?). Paneles de fotos ocultos.'
     },
     en: {
@@ -63,6 +68,11 @@ const STRINGS = {
         chaptersFail: 'could not list ~/chapters — ',
         chaptersFailLink: 'see /en/chapters',
         chaptersPage: '/en/chapters',
+        afUptime: (n) => `+${n} years of uptime`,
+        afToday: "It's AdminFest today!",
+        afAfter: (v) => `Thanks for coming. See you at v${v}.0`,
+        afDays: 'days',
+        afPhotoAlt: 'AdminFest photo',
         photosWarn: 'photos.json unavailable (missing Jekyll build?). Photo panels hidden.'
     }
 };
@@ -130,35 +140,134 @@ function lastFridayOfMonth(year, month) {
     return date;
 }
 
-// Show the AdminFest banner during July, displaying the automatically-calculated
-// last Friday of July (Día del SysAdmin).
-function setupAdminfestBanner() {
-    const banner = document.getElementById('adminfest-banner');
-    const dateEl = document.getElementById('adminfest-date');
-    if (!banner || !dateEl) return;
+// AdminFest band: always visible while this flag is on. The date conditional
+// (e.g. only near SysAdmin Day) plugs in here later.
+// AdminFest = SysAdmin Day = last Friday of July. The band is shown from
+// ADMINFEST_DAYS_BEFORE days before until ADMINFEST_DAYS_AFTER days after it,
+// recomputed every year. Add ?adminfest=1 to the URL to preview it any day.
+const ADMINFEST_DAYS_BEFORE = 30;
+const ADMINFEST_DAYS_AFTER = 7;
+const DAY_MS = 86400000;
+
+function adminfestEdition(now = new Date()) {
+    const year = now.getFullYear();
+    const date = lastFridayOfMonth(year, 6);
+    // During the week after, keep showing this year's edition; afterwards, next year's.
+    if (now.getTime() >= date.getTime() + (ADMINFEST_DAYS_AFTER + 1) * DAY_MS) {
+        return { year: year + 1, date: lastFridayOfMonth(year + 1, 6) };
+    }
+    return { year, date };
+}
+
+function shouldShowAdminfest(now = new Date()) {
+    if (new URLSearchParams(location.search).get('adminfest') === '1') return true;
+    const date = lastFridayOfMonth(now.getFullYear(), 6);
+    const start = date.getTime() - ADMINFEST_DAYS_BEFORE * DAY_MS;
+    const end = date.getTime() + (ADMINFEST_DAYS_AFTER + 1) * DAY_MS;
+    return now.getTime() >= start && now.getTime() < end;
+}
+
+function setupAdminfest() {
+    const sec = document.getElementById('adminfest');
+    if (!sec) return;
+
+    if (!shouldShowAdminfest()) {
+        sec.hidden = true;
+        const link = document.querySelector('.sb-windows a[href="#adminfest"]');
+        if (link && link.parentElement) link.parentElement.remove();
+        return;
+    }
 
     const now = new Date();
-    if (now.getMonth() !== 6) return; // 6 = July
-
-    const sysadminDay = lastFridayOfMonth(now.getFullYear(), 6);
-    const locale = (document.documentElement.lang || 'es').toLowerCase().startsWith('en') ? 'en-US' : 'es-AR';
-    const formatted = sysadminDay.toLocaleDateString(locale, {
+    const { year, date } = adminfestEdition(now);
+    const version = year - 2009;
+    const locale = LANG === 'en' ? 'en-US' : 'es-AR';
+    const formatted = date.toLocaleDateString(locale, {
         weekday: 'long',
         day: 'numeric',
         month: 'long'
     });
-    dateEl.textContent = formatted.charAt(0).toUpperCase() + formatted.slice(1);
+    // es-AR renders "viernes, 30 de julio" — the band drops the comma.
+    const dateLine = LANG === 'en'
+        ? formatted + ' · 7:00 PM'
+        : formatted.replace(',', '') + ' · 19:00';
 
-    banner.style.display = 'flex';
+    const el = (id) => sec.querySelector('#' + id);
+    const vEl = el('af-version');
+    if (vEl) vEl.textContent = 'v' + version + '.0';
+    const dEl = el('af-date');
+    if (dEl) dEl.textContent = dateLine;
+    const uEl = el('af-uptime');
+    if (uEl) uEl.textContent = S.afUptime(version);
 
-    const statusbar = document.querySelector('.statusbar');
-    const applyOffset = () => {
-        const h = banner.offsetHeight;
-        document.body.style.paddingTop = h + 'px';
-        if (statusbar) statusbar.style.top = h + 'px';
-    };
-    applyOffset();
-    window.addEventListener('resize', applyOffset);
+    // Type the alert strip once when it scrolls into view (instant under reduce).
+    const strip = el('af-alert-text');
+    if (strip) {
+        const text = strip.textContent;
+        if (REDUCED_MOTION || !('IntersectionObserver' in window)) {
+            strip.textContent = text;
+        } else {
+            strip.textContent = '';
+            new IntersectionObserver((entries, obs) => {
+                if (!entries[0].isIntersecting) return;
+                obs.disconnect();
+                let i = 0;
+                const tick = () => {
+                    i++;
+                    strip.textContent = text.slice(0, i);
+                    if (i < text.length) setTimeout(tick, 45);
+                };
+                tick();
+            }, { threshold: 0.5 }).observe(strip.parentElement);
+        }
+    }
+
+    // Live countdown, paused offscreen/hidden; on the day itself → "today" line.
+    const count = el('af-count');
+    if (count) {
+        const party = new Date(date); party.setHours(19, 0, 0, 0);
+        const dayEnd = date.getTime() + DAY_MS;
+        const two = (n) => String(n).padStart(2, '0');
+        const pad3 = (n) => String(n).padStart(3, '0');
+        let running = true;
+        const render = () => {
+            const t = Date.now();
+            if (t >= date.getTime() && t < dayEnd) {
+                count.innerHTML = '<span class="af-today">' + S.afToday + '</span>';
+                return;
+            }
+            if (t >= dayEnd) {
+                count.innerHTML = '<span class="af-today">' + S.afAfter(version + 1) + '</span>';
+                return;
+            }
+            const diff = Math.max(0, party.getTime() - t);
+            const days = Math.floor(diff / 86400000);
+            const h = Math.floor(diff / 3600000) % 24;
+            const m = Math.floor(diff / 60000) % 60;
+            const s = Math.floor(diff / 1000) % 60;
+            count.textContent = 'T-minus ' + pad3(days) + ' ' + S.afDays + ' ' +
+                two(h) + ':' + two(m) + ':' + two(s);
+        };
+        render();
+        setInterval(() => { if (running) render(); }, 1000);
+        watchVisible(sec, (v) => { running = v; if (v) render(); });
+    }
+}
+
+function setupAdminfestPhotos(paths) {
+    const grid = document.getElementById('af-photos');
+    if (!grid || !paths.length) return;
+    const frag = document.createDocumentFragment();
+    for (const p of paths) {
+        const img = document.createElement('img');
+        img.src = p;
+        img.alt = S.afPhotoAlt;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        frag.append(img);
+    }
+    grid.append(frag);
+    grid.classList.remove('hidden');
 }
 
 function setupClock() {
@@ -303,11 +412,12 @@ async function loadPhotos() {
         const data = await res.json();
         return {
             birras: Array.isArray(data.birras) ? data.birras : [],
-            nerdearla: Array.isArray(data.nerdearla) ? data.nerdearla : []
+            nerdearla: Array.isArray(data.nerdearla) ? data.nerdearla : [],
+            adminfest: Array.isArray(data.adminfest) ? data.adminfest : []
         };
     } catch {
         console.info(S.photosWarn);
-        return { birras: [], nerdearla: [] };
+        return { birras: [], nerdearla: [], adminfest: [] };
     }
 }
 
@@ -647,7 +757,7 @@ function setupNerdearlaBoot() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    setupAdminfestBanner();
+    setupAdminfest();
     setupClock();
     setupHeroScramble();
     setupMotto();
@@ -663,5 +773,6 @@ document.addEventListener('DOMContentLoaded', () => {
         setupPhotoCycle(photos.birras);
         setupBirrasSheet(photos.birras);
         setupNerdearlaPhotos(photos.nerdearla);
+        setupAdminfestPhotos(photos.adminfest);
     });
 });
